@@ -1,0 +1,100 @@
+cases:
+  - id: calculate_concept_sharedness
+    prompt: "I have word-association responses for 100 concepts from 120 participants. How do I calculate the representational sharedness score for each concept and test if concrete concepts are more shared than abstract ones?"
+    fixtures: []
+    rubric:
+      - "transforms responses into synthetic sentences using the standardized template"
+      - "encodes responses with sentence embeddings and computes round-robin pairwise cosine dissimilarities"
+      - "calculates continuous sharedness S_b = 1 - mean(delta_ijb)"
+      - "controls for polysemy (WordNet synset count) and word frequency in the partial correlation"
+    trigger_expected: true
+    assertions:
+      - type: matches_regex
+        target: "(sharedness|S_b|1\\s*-\\s*(mean|delta))"
+        weight: 1.0
+      - type: matches_regex
+        target: "(cosine dissimilarity|pairwise|dyad)"
+        weight: 0.9
+      - type: matches_regex
+        target: "(synthetic sentence|is associated with)"
+        weight: 0.8
+      - type: matches_regex
+        target: "(WordNet|synset|polysemy|covariate)"
+        weight: 0.7
+      - type: not_contains
+        target: "TODO"
+        weight: 0.3
+
+  - id: locate_variation_with_mantel_test
+    prompt: "We want to test whether geographical distance (absolute latitude) or generational age differences correlate with how differently people understand climate and sociopolitical concepts. How should we set up the statistical analysis?"
+    fixtures: []
+    rubric:
+      - "models the problem at the dyadic level with participant distance x_ij = |p_i - p_j|"
+      - "computes dyadic representational distance delta_ijb for each concept"
+      - "applies a Mantel permutation test to account for non-independence of dyadic pairs"
+      - "recommends at least 9,999 permutation iterations"
+    trigger_expected: true
+    assertions:
+      - type: matches_regex
+        target: "(Mantel|permutation test)"
+        weight: 1.0
+      - type: matches_regex
+        target: "(dyad|x_\\{?ij\\}?|predictor distance)"
+        weight: 0.9
+      - type: matches_regex
+        target: "(non-independence|round-robin|interdependen)"
+        weight: 0.8
+      - type: matches_regex
+        target: "(9,?999|permutations)"
+        weight: 0.6
+      - type: not_contains
+        target: "standard ordinary least squares without adjustment"
+        weight: 0.4
+
+  - id: evaluate_llm_representational_deviation
+    prompt: "We prompted an LLM 20 times per concept on normatively sensitive words (e.g. racism, violence, fairness) and want to compare its concept representations against human participants from SWOW. How do we test deviation and diversity?"
+    fixtures: []
+    rubric:
+      - "constructs the cross-group distribution Delta_AR and within-reference distribution Delta_RR"
+      - "performs a permutation test on mean deviation between LLM-human and human-human pairs"
+      - "evaluates representational compression / internal variability (standard deviation ratio) to avoid false alignment conclusions"
+      - "replicates the repeated sampling elicitation protocol"
+    trigger_expected: true
+    assertions:
+      - type: matches_regex
+        target: "(Delta_\\{?AR\\}?|Delta_\\{?RR\\}?|cross-group|within-reference)"
+        weight: 1.0
+      - type: matches_regex
+        target: "(permutation test|two-sided)"
+        weight: 0.8
+      - type: matches_regex
+        target: "(variability|variance|compression|standard deviation|homogeneity)"
+        weight: 0.9
+      - type: matches_regex
+        target: "(RLHF|centroid|collapse)"
+        weight: 0.6
+      - type: not_contains
+        target: "TODO"
+        weight: 0.3
+
+  - id: preprocess_free_association_traces
+    prompt: "We have raw free-association tuples from an online experiment: participant_id, cue_word, R1, R2, R3. How should they be cleaned and transformed before sentence embedding?"
+    fixtures: []
+    rubric:
+      - "filters out invalid tokens, placeholder strings, and incomplete responses"
+      - "requires minimum response threshold (e.g., N >= 75) for stable dyadic modeling"
+      - "formats into the synthetic sentence scaffolding: '[Cue word] is associated with [R1], [R2], and [R3].'"
+    trigger_expected: true
+    assertions:
+      - type: matches_regex
+        target: "(synthetic sentence|is associated with)"
+        weight: 1.0
+      - type: matches_regex
+        target: "(N\\s*>=\\s*75|threshold|sample size)"
+        weight: 0.8
+      - type: matches_regex
+        target: "(clean|strip|placeholder)"
+        weight: 0.7
+      - type: not_contains
+        target: "TODO"
+        weight: 0.3

@@ -1,0 +1,699 @@
+{
+  "schema": "arche-item-semantics/1",
+  "model": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+  "metric": "normalized_cosine_dissimilarity",
+  "generatedAt": "2026-10-23T03:30:13.773Z",
+  "thresholds": {
+    "weakAxisMargin": 0.02,
+    "redundantDelta": 0.1,
+    "langDriftCos": 0.5729
+  },
+  "dissimilarity": {
+    "identity_01|identity_02": 0.3828,
+    "identity_01|identity_03": 0.3209,
+    "identity_01|identity_04": 0.272,
+    "identity_02|identity_03": 0.293,
+    "identity_02|identity_04": 0.3679,
+    "identity_03|identity_04": 0.2325,
+    "identity_05|identity_06": 0.2952,
+    "identity_05|identity_07": 0.3096,
+    "identity_05|identity_08": 0.2335,
+    "identity_06|identity_07": 0.206,
+    "identity_06|identity_08": 0.2298,
+    "identity_07|identity_08": 0.2324,
+    "order_01|order_02": 0.1908,
+    "order_01|order_03": 0.2842,
+    "order_01|order_04": 0.2126,
+    "order_02|order_03": 0.282,
+    "order_02|order_04": 0.221,
+    "order_03|order_04": 0.3602,
+    "order_05|order_06": 0.23,
+    "order_05|order_07": 0.2731,
+    "order_05|order_08": 0.352,
+    "order_06|order_07": 0.3894,
+    "order_06|order_08": 0.324,
+    "order_07|order_08": 0.3584,
+    "action_01|action_02": 0.2763,
+    "action_01|action_03": 0.3084,
+    "action_01|action_04": 0.2712,
+    "action_02|action_03": 0.2662,
+    "action_02|action_04": 0.2606,
+    "action_03|action_04": 0.3783,
+    "action_05|action_06": 0.3629,
+    "action_05|action_07": 0.2055,
+    "action_05|action_08": 0.2488,
+    "action_06|action_07": 0.2971,
+    "action_06|action_08": 0.3858,
+    "action_07|action_08": 0.2757,
+    "cognition_01|cognition_02": 0.3809,
+    "cognition_01|cognition_03": 0.2134,
+    "cognition_01|cognition_04": 0.3353,
+    "cognition_02|cognition_03": 0.3815,
+    "cognition_02|cognition_04": 0.2984,
+    "cognition_03|cognition_04": 0.3837,
+    "cognition_05|cognition_06": 0.32,
+    "cognition_05|cognition_07": 0.2531,
+    "cognition_05|cognition_08": 0.3078,
+    "cognition_06|cognition_07": 0.4258,
+    "cognition_06|cognition_08": 0.2847,
+    "cognition_07|cognition_08": 0.2898,
+    "expression_01|expression_02": 0.37,
+    "expression_01|expression_03": 0.2211,
+    "expression_01|expression_04": 0.1397,
+    "expression_02|expression_03": 0.2915,
+    "expression_02|expression_04": 0.3002,
+    "expression_03|expression_04": 0.2333,
+    "expression_05|expression_06": 0.2809,
+    "expression_05|expression_07": 0.2687,
+    "expression_05|expression_08": 0.3189,
+    "expression_06|expression_07": 0.3136,
+    "expression_06|expression_08": 0.3968,
+    "expression_07|expression_08": 0.4351,
+    "horizon_01|horizon_02": 0.3708,
+    "horizon_01|horizon_03": 0.2124,
+    "horizon_01|horizon_04": 0.2637,
+    "horizon_02|horizon_03": 0.2613,
+    "horizon_02|horizon_04": 0.2688,
+    "horizon_03|horizon_04": 0.3199,
+    "horizon_05|horizon_06": 0.3301,
+    "horizon_05|horizon_07": 0.2971,
+    "horizon_05|horizon_08": 0.2932,
+    "horizon_06|horizon_07": 0.3804,
+    "horizon_06|horizon_08": 0.2512,
+    "horizon_07|horizon_08": 0.3488
+  },
+  "audit": [
+    {
+      "id": "identity_01",
+      "axisId": "identity",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5617,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.5055,
+      "axisMargin": 0.0562,
+      "poleMargin": -0.129,
+      "crossLingualCos": 0.9074,
+      "flags": []
+    },
+    {
+      "id": "identity_02",
+      "axisId": "identity",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.4982,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.6312,
+      "axisMargin": -0.133,
+      "poleMargin": -0.1459,
+      "crossLingualCos": 0.92,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "identity_03",
+      "axisId": "identity",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6207,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5046,
+      "axisMargin": 0.1161,
+      "poleMargin": 0.0072,
+      "crossLingualCos": 0.7998,
+      "flags": []
+    },
+    {
+      "id": "identity_04",
+      "axisId": "identity",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6259,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.4722,
+      "axisMargin": 0.1537,
+      "poleMargin": -0.0458,
+      "crossLingualCos": 0.7891,
+      "flags": []
+    },
+    {
+      "id": "identity_05",
+      "axisId": "identity",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.627,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5586,
+      "axisMargin": 0.0684,
+      "poleMargin": -0.1083,
+      "crossLingualCos": 0.9505,
+      "flags": []
+    },
+    {
+      "id": "identity_06",
+      "axisId": "identity",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5857,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5417,
+      "axisMargin": 0.044,
+      "poleMargin": 0.1366,
+      "crossLingualCos": 0.8607,
+      "flags": []
+    },
+    {
+      "id": "identity_07",
+      "axisId": "identity",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.6772,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.5402,
+      "axisMargin": 0.137,
+      "poleMargin": -0.0336,
+      "crossLingualCos": 0.4635,
+      "flags": [
+        "LANG_DRIFT"
+      ]
+    },
+    {
+      "id": "identity_08",
+      "axisId": "identity",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.7375,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.6239,
+      "axisMargin": 0.1136,
+      "poleMargin": -0.0335,
+      "crossLingualCos": 0.3873,
+      "flags": [
+        "LANG_DRIFT"
+      ]
+    },
+    {
+      "id": "order_01",
+      "axisId": "order",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6533,
+      "strongestOtherAxis": "cognition",
+      "strongestOtherLoading": 0.4764,
+      "axisMargin": 0.1769,
+      "poleMargin": 0.2027,
+      "crossLingualCos": 0.41,
+      "flags": [
+        "LANG_DRIFT"
+      ]
+    },
+    {
+      "id": "order_02",
+      "axisId": "order",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6525,
+      "strongestOtherAxis": "cognition",
+      "strongestOtherLoading": 0.4602,
+      "axisMargin": 0.1923,
+      "poleMargin": 0.1926,
+      "crossLingualCos": 0.5281,
+      "flags": [
+        "LANG_DRIFT"
+      ]
+    },
+    {
+      "id": "order_03",
+      "axisId": "order",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5227,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.413,
+      "axisMargin": 0.1097,
+      "poleMargin": -0.0142,
+      "crossLingualCos": 0.9411,
+      "flags": []
+    },
+    {
+      "id": "order_04",
+      "axisId": "order",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5234,
+      "strongestOtherAxis": "horizon",
+      "strongestOtherLoading": 0.3968,
+      "axisMargin": 0.1266,
+      "poleMargin": 0.2051,
+      "crossLingualCos": 0.8668,
+      "flags": []
+    },
+    {
+      "id": "order_05",
+      "axisId": "order",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.55,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.4042,
+      "axisMargin": 0.1458,
+      "poleMargin": 0.1758,
+      "crossLingualCos": 0.7983,
+      "flags": []
+    },
+    {
+      "id": "order_06",
+      "axisId": "order",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.6214,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5545,
+      "axisMargin": 0.0669,
+      "poleMargin": -0.0756,
+      "crossLingualCos": 0.7612,
+      "flags": []
+    },
+    {
+      "id": "order_07",
+      "axisId": "order",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.3712,
+      "strongestOtherAxis": "horizon",
+      "strongestOtherLoading": 0.4724,
+      "axisMargin": -0.1012,
+      "poleMargin": 0.1395,
+      "crossLingualCos": 0.8322,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "order_08",
+      "axisId": "order",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.4587,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5268,
+      "axisMargin": -0.0681,
+      "poleMargin": -0.0076,
+      "crossLingualCos": 0.9093,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "action_01",
+      "axisId": "action",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5851,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.566,
+      "axisMargin": 0.0191,
+      "poleMargin": 0.0407,
+      "crossLingualCos": 0.9244,
+      "flags": [
+        "WEAK_AXIS"
+      ]
+    },
+    {
+      "id": "action_02",
+      "axisId": "action",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6256,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.4593,
+      "axisMargin": 0.1663,
+      "poleMargin": 0.0757,
+      "crossLingualCos": 0.7672,
+      "flags": []
+    },
+    {
+      "id": "action_03",
+      "axisId": "action",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5707,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.5593,
+      "axisMargin": 0.0114,
+      "poleMargin": -0.1035,
+      "crossLingualCos": 0.7791,
+      "flags": [
+        "WEAK_AXIS"
+      ]
+    },
+    {
+      "id": "action_04",
+      "axisId": "action",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.4924,
+      "strongestOtherAxis": "horizon",
+      "strongestOtherLoading": 0.4756,
+      "axisMargin": 0.0168,
+      "poleMargin": 0.0838,
+      "crossLingualCos": 0.7855,
+      "flags": [
+        "WEAK_AXIS"
+      ]
+    },
+    {
+      "id": "action_05",
+      "axisId": "action",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.6524,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.6519,
+      "axisMargin": 0.0005,
+      "poleMargin": 0.0181,
+      "crossLingualCos": 0.806,
+      "flags": [
+        "WEAK_AXIS"
+      ]
+    },
+    {
+      "id": "action_06",
+      "axisId": "action",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.458,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.4092,
+      "axisMargin": 0.0488,
+      "poleMargin": -0.0843,
+      "crossLingualCos": 0.9416,
+      "flags": []
+    },
+    {
+      "id": "action_07",
+      "axisId": "action",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.6618,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.5747,
+      "axisMargin": 0.0871,
+      "poleMargin": 0.0752,
+      "crossLingualCos": 0.7677,
+      "flags": []
+    },
+    {
+      "id": "action_08",
+      "axisId": "action",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.4927,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.543,
+      "axisMargin": -0.0503,
+      "poleMargin": 0.0871,
+      "crossLingualCos": 0.8083,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "cognition_01",
+      "axisId": "cognition",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5177,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.3465,
+      "axisMargin": 0.1712,
+      "poleMargin": 0.0828,
+      "crossLingualCos": 0.9121,
+      "flags": []
+    },
+    {
+      "id": "cognition_02",
+      "axisId": "cognition",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.4208,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.4742,
+      "axisMargin": -0.0534,
+      "poleMargin": -0.0053,
+      "crossLingualCos": 0.849,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "cognition_03",
+      "axisId": "cognition",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5521,
+      "strongestOtherAxis": "expression",
+      "strongestOtherLoading": 0.388,
+      "axisMargin": 0.1641,
+      "poleMargin": -0.0549,
+      "crossLingualCos": 0.7874,
+      "flags": []
+    },
+    {
+      "id": "cognition_04",
+      "axisId": "cognition",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5758,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.4411,
+      "axisMargin": 0.1347,
+      "poleMargin": -0.157,
+      "crossLingualCos": 0.7551,
+      "flags": []
+    },
+    {
+      "id": "cognition_05",
+      "axisId": "cognition",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5643,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.3796,
+      "axisMargin": 0.1847,
+      "poleMargin": 0.0662,
+      "crossLingualCos": 0.8635,
+      "flags": []
+    },
+    {
+      "id": "cognition_06",
+      "axisId": "cognition",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5288,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.4601,
+      "axisMargin": 0.0687,
+      "poleMargin": -0.1439,
+      "crossLingualCos": 0.8015,
+      "flags": []
+    },
+    {
+      "id": "cognition_07",
+      "axisId": "cognition",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.4674,
+      "strongestOtherAxis": "horizon",
+      "strongestOtherLoading": 0.3851,
+      "axisMargin": 0.0823,
+      "poleMargin": 0.0543,
+      "crossLingualCos": 0.9073,
+      "flags": []
+    },
+    {
+      "id": "cognition_08",
+      "axisId": "cognition",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.6118,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5314,
+      "axisMargin": 0.0804,
+      "poleMargin": -0.005,
+      "crossLingualCos": 0.9638,
+      "flags": []
+    },
+    {
+      "id": "expression_01",
+      "axisId": "expression",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6518,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.5426,
+      "axisMargin": 0.1092,
+      "poleMargin": 0.1348,
+      "crossLingualCos": 0.6852,
+      "flags": []
+    },
+    {
+      "id": "expression_02",
+      "axisId": "expression",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.4697,
+      "strongestOtherAxis": "cognition",
+      "strongestOtherLoading": 0.4281,
+      "axisMargin": 0.0416,
+      "poleMargin": 0.0128,
+      "crossLingualCos": 0.7036,
+      "flags": []
+    },
+    {
+      "id": "expression_03",
+      "axisId": "expression",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6082,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.3661,
+      "axisMargin": 0.2421,
+      "poleMargin": 0.1703,
+      "crossLingualCos": 0.7789,
+      "flags": []
+    },
+    {
+      "id": "expression_04",
+      "axisId": "expression",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6112,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.5351,
+      "axisMargin": 0.0761,
+      "poleMargin": 0.2965,
+      "crossLingualCos": 0.8815,
+      "flags": []
+    },
+    {
+      "id": "expression_05",
+      "axisId": "expression",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5174,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.6061,
+      "axisMargin": -0.0887,
+      "poleMargin": 0.2299,
+      "crossLingualCos": 0.6755,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "expression_06",
+      "axisId": "expression",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5468,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.4522,
+      "axisMargin": 0.0946,
+      "poleMargin": -0.0298,
+      "crossLingualCos": 0.8583,
+      "flags": []
+    },
+    {
+      "id": "expression_07",
+      "axisId": "expression",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5824,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.596,
+      "axisMargin": -0.0136,
+      "poleMargin": -0.1218,
+      "crossLingualCos": 0.6995,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "expression_08",
+      "axisId": "expression",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.2661,
+      "strongestOtherAxis": "action",
+      "strongestOtherLoading": 0.3246,
+      "axisMargin": -0.0585,
+      "poleMargin": 0.1014,
+      "crossLingualCos": 0.8255,
+      "flags": [
+        "OFF_AXIS"
+      ]
+    },
+    {
+      "id": "horizon_01",
+      "axisId": "horizon",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.462,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.343,
+      "axisMargin": 0.119,
+      "poleMargin": 0.2149,
+      "crossLingualCos": 0.7971,
+      "flags": []
+    },
+    {
+      "id": "horizon_02",
+      "axisId": "horizon",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6612,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.3864,
+      "axisMargin": 0.2748,
+      "poleMargin": -0.1765,
+      "crossLingualCos": 0.8812,
+      "flags": []
+    },
+    {
+      "id": "horizon_03",
+      "axisId": "horizon",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.5839,
+      "strongestOtherAxis": "order",
+      "strongestOtherLoading": 0.5755,
+      "axisMargin": 0.0084,
+      "poleMargin": 0.1227,
+      "crossLingualCos": 0.752,
+      "flags": [
+        "WEAK_AXIS"
+      ]
+    },
+    {
+      "id": "horizon_04",
+      "axisId": "horizon",
+      "agreePole": "LEFT",
+      "ownAxisLoading": 0.6605,
+      "strongestOtherAxis": "cognition",
+      "strongestOtherLoading": 0.345,
+      "axisMargin": 0.3155,
+      "poleMargin": -0.0925,
+      "crossLingualCos": 0.8082,
+      "flags": []
+    },
+    {
+      "id": "horizon_05",
+      "axisId": "horizon",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5523,
+      "strongestOtherAxis": "cognition",
+      "strongestOtherLoading": 0.4177,
+      "axisMargin": 0.1346,
+      "poleMargin": 0.0121,
+      "crossLingualCos": 0.7223,
+      "flags": []
+    },
+    {
+      "id": "horizon_06",
+      "axisId": "horizon",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.521,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.5114,
+      "axisMargin": 0.0096,
+      "poleMargin": -0.0142,
+      "crossLingualCos": 0.9275,
+      "flags": [
+        "WEAK_AXIS"
+      ]
+    },
+    {
+      "id": "horizon_07",
+      "axisId": "horizon",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.5005,
+      "strongestOtherAxis": "cognition",
+      "strongestOtherLoading": 0.4349,
+      "axisMargin": 0.0656,
+      "poleMargin": -0.0929,
+      "crossLingualCos": 0.7901,
+      "flags": []
+    },
+    {
+      "id": "horizon_08",
+      "axisId": "horizon",
+      "agreePole": "RIGHT",
+      "ownAxisLoading": 0.6019,
+      "strongestOtherAxis": "identity",
+      "strongestOtherLoading": 0.5047,
+      "axisMargin": 0.0972,
+      "poleMargin": -0.0105,
+      "crossLingualCos": 0.7802,
+      "flags": []
+    }
+  ]
+}

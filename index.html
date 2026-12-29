@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Archetypal Compass - Psyche Navigation & Self-Knowledge</title>
+
+  <!-- PWA & Mobile Web App Meta -->
+  <meta name="description" content="Interactive psychometric self-knowledge navigation across 12 Master Archetypes, 48 Sub-archetypes, and 6 dimensional polar axes." />
+  <meta name="theme-color" content="#0B0F17" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Arche Compass" />
+
+  <!-- OpenGraph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Archetypal Compass - Psyche Navigation" />
+  <meta property="og:description" content="Discover your dominant archetype, polar tensions, and cardinal quadrant alignment." />
+  <meta property="og:image" content="icons/icon-512.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Archetypal Compass" />
+  <meta name="twitter:description" content="Self-knowledge navigation across 12 Master Archetypes and 6 polar axes." />
+  <meta name="twitter:image" content="icons/icon-512.png" />
+
+  <!-- PWA Manifest & App Icons -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+
+  <!-- Google Fonts: Outfit, Inter, Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Material Symbols Outlined -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Local Tokens CSS (Loaded before Tailwind) -->
+  <link rel="stylesheet" href="src/tokens.css" />
+
+  <!-- Tailwind CSS CDN with Dynamic CSS Variables -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "quadrant-singularity": "var(--quadrant-singularity)",
+            "quadrant-singularity-deep": "var(--quadrant-singularity-deep)",
+            "quadrant-liberty": "var(--quadrant-liberty)",
+            "quadrant-liberty-deep": "var(--quadrant-liberty-deep)",
+            "quadrant-collectivity": "var(--quadrant-collectivity)",
+            "quadrant-collectivity-deep": "var(--quadrant-collectivity-deep)",
+            "quadrant-regularity": "var(--quadrant-regularity)",
+            "quadrant-regularity-deep": "var(--quadrant-regularity-deep)",
+            "canvas-base": "var(--canvas-base)",
+            "canvas-elevated": "var(--canvas-elevated)",
+            "surface-dim": "var(--surface-dim)",
+            "surface-variant": "var(--surface-variant)",
+            "surface-glass-subtle": "var(--surface-glass-subtle)",
+            "surface-glass-elevated": "var(--surface-glass-elevated)",
+            "surface-container-high": "var(--surface-container-high)",
+            "border-glass": "var(--border-glass)",
+            "border-glass-active": "var(--border-glass-active)",
+            "border-glass-hover": "var(--border-glass-hover)",
+            "text-primary": "var(--text-primary)",
+            "text-secondary": "var(--text-secondary)",
+            "text-muted": "var(--text-muted)",
+            "pole-assertive": "var(--pole-assertive)",
+            "pole-receptive": "var(--pole-receptive)",
+            "pole-empirical": "var(--pole-empirical)",
+            "pole-intuitive": "var(--pole-intuitive)",
+            "pole-magnetic": "var(--pole-magnetic)",
+            "pole-grounded": "var(--pole-grounded)",
+            "pole-vanguard": "var(--pole-vanguard)",
+            "pole-heritage": "var(--pole-heritage)"
+          },
+          fontFamily: {
+            display: ["Outfit", "sans-serif"],
+            body: ["Inter", "sans-serif"],
+            mono: ["Space Mono", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    @keyframes spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulse-halo {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+    .animate-spin-slow {
+      animation: spin-slow 90s linear infinite;
+    }
+    .animate-pulse-halo {
+      animation: pulse-halo 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-canvas-base text-text-primary min-h-screen antialiased selection:bg-quadrant-singularity selection:text-white transition-colors duration-200">
+  <div id="app" class="w-full min-h-screen"></div>
+
+  <!-- Main Application Router Entrypoint -->
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

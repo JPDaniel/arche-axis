@@ -1,0 +1,50 @@
+﻿[
+  {
+    "id": "identity",
+    "label": "Identity & Belonging",
+    "leftPole": "Singularity",
+    "rightPole": "Collectivity",
+    "leftColor": "#2F6DC0",
+    "rightColor": "#E0407B"
+  },
+  {
+    "id": "order",
+    "label": "Order & Fluidity",
+    "leftPole": "Regularity",
+    "rightPole": "Liberty",
+    "leftColor": "#7E42A8",
+    "rightColor": "#12907F"
+  },
+  {
+    "id": "action",
+    "label": "Stance in Action",
+    "leftPole": "Assertive",
+    "rightPole": "Receptive",
+    "leftColor": "#D9383A",
+    "rightColor": "#3E92CC"
+  },
+  {
+    "id": "cognition",
+    "label": "Mode of Thought",
+    "leftPole": "Empirical",
+    "rightPole": "Intuitive",
+    "leftColor": "#3066BE",
+    "rightColor": "#9A348E"
+  },
+  {
+    "id": "expression",
+    "label": "Social Expression",
+    "leftPole": "Magnetic",
+    "rightPole": "Grounded",
+    "leftColor": "#E55934",
+    "rightColor": "#4B6858"
+  },
+  {
+    "id": "horizon",
+    "label": "Temporal Orientation",
+    "leftPole": "Vanguard",
+    "rightPole": "Heritage",
+    "leftColor": "#00A896",
+    "rightColor": "#8F5D38"
+  }
+]

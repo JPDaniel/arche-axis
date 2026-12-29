@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Archetypal Compass — Psyche Navigation</title>
+<!-- Google Fonts: Outfit, Inter, Space Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with CDN Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "quadrant-collectivity-deep": "#059669",
+            "on-primary-container": "#0d0096",
+            "primary-fixed-dim": "#c0c1ff",
+            "on-primary-fixed": "#07006c",
+            "border-glass-active": "rgba(255, 255, 255, 0.20)",
+            "inverse-on-surface": "#2c3039",
+            "surface-variant": "#31353e",
+            "on-surface-variant": "#c7c4d7",
+            "secondary": "#ffb95f",
+            "on-secondary-fixed-variant": "#653e00",
+            "text-secondary": "#94A3B8",
+            "secondary-container": "#ee9800",
+            "pole-grounded": "#10B981",
+            "surface-glass-subtle": "rgba(26, 34, 52, 0.65)",
+            "quadrant-singularity-deep": "#4F46E5",
+            "inverse-primary": "#494bd6",
+            "surface-container-high": "#262a33",
+            "tertiary-fixed-dim": "#4edea3",
+            "text-muted": "#64748B",
+            "pole-magnetic": "#EC4899",
+            "on-secondary": "#472a00",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "on-tertiary": "#003824",
+            "on-tertiary-container": "#000703",
+            "surface-glass-elevated": "#232E45",
+            "surface-container-low": "#181c24",
+            "tertiary-container": "#00885d",
+            "pole-heritage": "#6366F1",
+            "on-secondary-fixed": "#2a1700",
+            "pole-assertive": "#EF4444",
+            "primary-container": "#8083ff",
+            "inverse-surface": "#dfe2ee",
+            "quadrant-collectivity-glow": "rgba(16, 185, 129, 0.25)",
+            "primary": "#c0c1ff",
+            "secondary-fixed-dim": "#ffb95f",
+            "on-surface": "#dfe2ee",
+            "primary-fixed": "#e1e0ff",
+            "outline": "#908fa0",
+            "quadrant-liberty-deep": "#D97706",
+            "tertiary": "#4edea3",
+            "quadrant-collectivity": "#10B981",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#5b3800",
+            "on-error": "#690005",
+            "pole-intuitive": "#8B5CF6",
+            "surface-dim": "#0f131c",
+            "quadrant-regularity-glow": "rgba(6, 182, 212, 0.25)",
+            "surface-container-lowest": "#0a0e16",
+            "quadrant-regularity": "#06B6D4",
+            "surface-bright": "#353942",
+            "surface-container": "#1c2028",
+            "on-error-container": "#ffdad6",
+            "background": "#0f131c",
+            "surface-container-highest": "#31353e",
+            "canvas-base": "#0B0F17",
+            "on-primary": "#1000a9",
+            "quadrant-singularity-glow": "rgba(99, 102, 241, 0.25)",
+            "text-primary": "#F8FAFC",
+            "quadrant-regularity-deep": "#0891B2",
+            "canvas-elevated": "#111827",
+            "on-tertiary-fixed": "#002113",
+            "quadrant-liberty-glow": "rgba(245, 158, 11, 0.25)",
+            "quadrant-liberty": "#F59E0B",
+            "error": "#ffb4ab",
+            "quadrant-singularity": "#6366F1",
+            "border-glass": "rgba(255, 255, 255, 0.08)",
+            "pole-vanguard": "#F59E0B",
+            "pole-empirical": "#06B6D4",
+            "surface-tint": "#c0c1ff",
+            "pole-receptive": "#3B82F6",
+            "on-tertiary-fixed-variant": "#005236",
+            "secondary-fixed": "#ffddb8",
+            "error-container": "#93000a",
+            "outline-variant": "#464554",
+            "surface": "#0f131c",
+            "on-background": "#dfe2ee"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.75rem",
+            "margin-lg": "2.5rem",
+            "margin-md": "1.5rem",
+            "space-2xl": "3rem",
+            "space-2xs": "0.25rem",
+            "gutter-sm": "0.75rem",
+            "margin": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "space-xs": "0.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "mono-code-tag": ["Space Mono"],
+            "question-statement-mobile": ["Inter"],
+            "body-regular": ["Inter"],
+            "label-action": ["Inter"],
+            "question-statement": ["Inter"],
+            "body-medium": ["Inter"],
+            "mono-vector": ["Space Mono"],
+            "mono-metric": ["Space Mono"],
+            "headline-section": ["Outfit"],
+            "display-hero": ["Outfit"],
+            "headline-archetype": ["Outfit"],
+            "display-hero-mobile": ["Outfit"],
+            "body-compact": ["Inter"]
+          },
+          "fontSize": {
+            "mono-code-tag": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "400" }],
+            "question-statement-mobile": ["17px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-regular": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-action": ["14px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "question-statement": ["19px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-medium": ["15px", { "lineHeight": "22px", "fontWeight": "500" }],
+            "mono-vector": ["13px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "mono-metric": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-section": ["22px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "display-hero": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-archetype": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "display-hero-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+            "body-compact": ["13px", { "lineHeight": "18px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* Subtle celestial rotating reticle */
+    @keyframes spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulse-halo {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.08); opacity: 1; }
+    }
+    .animate-spin-slow {
+      animation: spin-slow 80s linear infinite;
+    }
+    .animate-pulse-halo {
+      animation: pulse-halo 4s ease-in-out infinite;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-canvas-base text-text-primary min-h-screen antialiased selection:bg-quadrant-singularity selection:text-text-primary pb-32">
+<!-- Ambient Cosmic Quadrant Luminescence (Level 0 Canvas Base) -->
+<div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+<div class="absolute -top-[20%] -left-[20%] w-[380px] h-[380px] rounded-full bg-quadrant-singularity-deep opacity-20 blur-[120px]"></div>
+<div class="absolute top-[15%] -right-[20%] w-[380px] h-[380px] rounded-full bg-quadrant-liberty-deep opacity-20 blur-[130px]"></div>
+<div class="absolute bottom-[20%] -left-[15%] w-[360px] h-[360px] rounded-full bg-quadrant-regularity-deep opacity-15 blur-[120px]"></div>
+<div class="absolute bottom-[5%] -right-[15%] w-[360px] h-[360px] rounded-full bg-quadrant-collectivity-deep opacity-20 blur-[120px]"></div>
+</div>
+<!-- Shared TopAppBar Component -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-space-md py-space-xs max-w-screen-sm mx-auto bg-surface-glass-subtle backdrop-blur-md border-b border-border-glass shadow-[0_8px_32px_0_rgba(0,0,0,0.37)]">
+<div class="flex items-center gap-space-xs">
+<button aria-label="Go Back" class="w-9 h-9 rounded-full flex items-center justify-center text-text-secondary hover:text-text-primary hover:bg-surface-variant active:scale-[0.98] transition-all duration-200 ease-out" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-surface-glass-elevated border border-border-glass-active flex items-center justify-center text-quadrant-singularity shadow-[0_0_12px_var(--quadrant-singularity-glow)]">
+<span class="material-symbols-outlined text-[16px]" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+</div>
+<span class="font-headline-archetype text-headline-archetype text-text-primary tracking-tight text-[18px]">Archetypal Compass</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-1 rounded-full bg-surface-glass-elevated border border-border-glass font-mono-code-tag text-mono-code-tag text-primary">Quick</span>
+</div>
+</header>
+<!-- Main Viewport Shell: Single-column mobile-first stack -->
+<main class="relative z-10 max-w-screen-sm mx-auto px-space-md pt-20 flex flex-col gap-space-lg">
+<!-- Hero Header Section -->
+<section class="flex flex-col items-center text-center pt-space-xs">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-glass-subtle border border-border-glass-active backdrop-blur-md mb-3 shadow-[0_0_14px_rgba(99,102,241,0.25)]">
+<span class="w-2 h-2 rounded-full bg-quadrant-singularity animate-ping"></span>
+<span class="font-mono-code-tag text-mono-code-tag text-text-primary">PSYCHOMETRIC TERMINAL v3.4</span>
+</div>
+<h1 class="font-display-hero-mobile text-display-hero-mobile md:font-display-hero md:text-display-hero text-text-primary tracking-tight max-w-[340px] md:max-w-none">
+        Discover Your Archetypal Coordinates
+      </h1>
+<p class="font-body-regular text-body-regular text-text-secondary mt-space-xs max-w-[320px]">
+        Map your internal psyche across the 4 quadrants of <span class="text-quadrant-singularity font-medium">Singularity</span>, <span class="text-quadrant-liberty font-medium">Liberty</span>, <span class="text-quadrant-collectivity font-medium">Collectivity</span>, and <span class="text-quadrant-regularity font-medium">Regularity</span>.
+      </p>
+</section>
+<!-- Celestial Compass Visualizer Preview (Roda Arquetípica Preview) -->
+<section class="relative flex justify-center items-center py-space-xs">
+<div class="relative w-[280px] h-[280px] sm:w-[320px] sm:h-[320px] rounded-full bg-surface-glass-subtle/40 backdrop-blur-md border border-border-glass flex items-center justify-center p-3 shadow-[0_0_36px_rgba(0,0,0,0.6)]">
+<!-- Rotating Outer Coordinates Ring -->
+<svg class="absolute inset-0 w-full h-full animate-spin-slow pointer-events-none" viewbox="0 0 320 320">
+<circle cx="160" cy="160" fill="none" r="148" stroke="rgba(255,255,255,0.06)" stroke-dasharray="2 6" stroke-width="1"></circle>
+<circle cx="160" cy="160" fill="none" r="130" stroke="rgba(255,255,255,0.12)" stroke-width="1"></circle>
+<!-- Monospace Spoke Degree Labels -->
+<text class="font-mono-code-tag text-[9px] fill-quadrant-singularity font-bold tracking-wider" fill="#6366F1" text-anchor="middle" x="160" y="24">01A • SINGULARITY</text>
+<text class="font-mono-code-tag text-[9px] fill-quadrant-liberty font-bold tracking-wider" fill="#F59E0B" text-anchor="middle" transform="rotate(90 296 164)" x="296" y="164">04A • LIBERTY</text>
+<text class="font-mono-code-tag text-[9px] fill-quadrant-collectivity font-bold tracking-wider" fill="#10B981" text-anchor="middle" x="160" y="306">07A • COLLECTIVITY</text>
+<text class="font-mono-code-tag text-[9px] fill-quadrant-regularity font-bold tracking-wider" fill="#06B6D4" text-anchor="middle" transform="rotate(-90 24 164)" x="24" y="164">10A • REGULARITY</text>
+</svg>
+<!-- Cardinal Crosshairs -->
+<div class="absolute inset-x-8 top-1/2 h-[1px] bg-gradient-to-r from-quadrant-regularity/40 via-border-glass to-quadrant-liberty/40"></div>
+<div class="absolute inset-y-8 left-1/2 w-[1px] bg-gradient-to-b from-quadrant-singularity/40 via-border-glass to-quadrant-collectivity/40"></div>
+<!-- Astrolabe Concentric Rings -->
+<div class="w-[200px] h-[200px] rounded-full border border-border-glass-active/40 flex items-center justify-center">
+<div class="w-[140px] h-[140px] rounded-full border border-border-glass/30 flex items-center justify-center">
+<!-- Center Celestial Reticle Node -->
+<div class="relative w-16 h-16 rounded-full bg-surface-glass-elevated/80 backdrop-blur-md border border-border-glass-active flex items-center justify-center animate-pulse-halo shadow-[0_0_24px_rgba(99,102,241,0.5)]">
+<span class="material-symbols-outlined text-primary text-[28px]" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<div class="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-secondary shadow-[0_0_8px_#F59E0B]"></div>
+</div>
+</div>
+</div>
+<!-- Dynamic Coordinates Floating Badge -->
+<div class="absolute bottom-2 px-3 py-1 rounded-full bg-surface-container-high/90 border border-border-glass-active backdrop-blur-md shadow-md flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-pole-grounded"></span>
+<span class="font-mono-vector text-[11px] text-text-primary tracking-wider">RETICLE: [S:64 | L:28 | C:14 | R:42]</span>
+</div>
+</div>
+</section>
+<!-- Assessment Mode Selector Section -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-headline-section text-[17px] text-text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="tune">tune</span>
+          Select Diagnostic Scope
+        </h2>
+<span class="font-mono-code-tag text-mono-code-tag text-text-muted">CALIBRATED</span>
+</div>
+<!-- Mode Card 1: Quick Assessment (Active / Popular) -->
+<label class="group relative block cursor-pointer rounded-xl bg-surface-glass-elevated border-2 border-quadrant-singularity p-space-md shadow-[0_0_24px_var(--quadrant-singularity-glow)] transition-all duration-200 active:scale-[0.99]">
+<input checked="" class="sr-only peer" name="diagnostic_mode" type="radio" value="quick"/>
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-quadrant-singularity/20 border border-quadrant-singularity/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="bolt">bolt</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-section text-[18px] text-text-primary">Quick Assessment</span>
+<span class="px-2 py-0.5 rounded-full bg-quadrant-liberty/20 border border-quadrant-liberty text-quadrant-liberty font-mono-code-tag text-[10px] font-bold">
+                  POPULAR
+                </span>
+</div>
+<p class="font-body-compact text-body-compact text-text-secondary mt-0.5">
+                12 Essential Polarities • ~3 mins
+              </p>
+</div>
+</div>
+<!-- Radio Custom Pip -->
+<div class="w-5 h-5 rounded-full border-2 border-quadrant-singularity flex items-center justify-center mt-1">
+<div class="w-2.5 h-2.5 rounded-full bg-quadrant-singularity shadow-[0_0_8px_#6366F1]"></div>
+</div>
+</div>
+<p class="font-body-regular text-body-compact text-text-secondary mt-space-sm pl-1 border-t border-border-glass pt-space-xs">
+          Ideal for fast quadrant indexing and determining primary archetypal family balance.
+        </p>
+</label>
+<!-- Mode Card 2: Complete Diagnosis (Comprehensive) -->
+<label class="group relative block cursor-pointer rounded-xl bg-surface-glass-subtle border border-border-glass hover:border-border-glass-active hover:bg-surface-glass-elevated/70 p-space-md transition-all duration-200 active:scale-[0.99]">
+<input class="sr-only peer" name="diagnostic_mode" type="radio" value="complete"/>
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-variant border border-border-glass flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-[24px]" data-icon="psychology">psychology</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-section text-[18px] text-text-primary">Complete Diagnosis</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-variant border border-border-glass text-text-secondary font-mono-code-tag text-[10px]">
+                  DEEP SCAN
+                </span>
+</div>
+<p class="font-body-compact text-body-compact text-text-secondary mt-0.5">
+                48 Quadrant Inquiries • ~10 mins
+              </p>
+</div>
+</div>
+<!-- Radio Custom Pip Idle -->
+<div class="w-5 h-5 rounded-full border border-border-glass-active flex items-center justify-center mt-1">
+<div class="w-2.5 h-2.5 rounded-full bg-transparent"></div>
+</div>
+</div>
+<div class="flex items-center justify-between border-t border-border-glass mt-space-sm pt-space-xs">
+<span class="font-mono-code-tag text-mono-code-tag text-quadrant-regularity">FULL 12-SPOKE SPECTRUM</span>
+<span class="font-mono-code-tag text-mono-code-tag text-text-muted">HIGH FIDELITY</span>
+</div>
+</label>
+</section>
+<!-- Methodological Anchors & Visual Tokens Bento Grid -->
+<section class="flex flex-col gap-space-xs">
+<span class="font-mono-code-tag text-mono-code-tag text-text-muted px-1">INSTRUMENT ARCHITECTURE</span>
+<div class="grid grid-cols-2 gap-space-xs">
+<!-- Tile 1: 5-Point Likert -->
+<div class="p-space-sm rounded-xl bg-surface-glass-subtle border border-border-glass flex flex-col justify-between">
+<div>
+<div class="w-7 h-7 rounded-md bg-surface-variant/80 flex items-center justify-center text-secondary mb-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="linear_scale">linear_scale</span>
+</div>
+<h3 class="font-label-action text-label-action text-text-primary">5-Point Likert</h3>
+<p class="font-body-compact text-body-compact text-text-secondary mt-1">
+              Nuanced gradient response tiles calibrated for high introspective accuracy.
+            </p>
+</div>
+<div class="flex gap-1 mt-3">
+<div class="h-1 flex-1 rounded bg-surface-variant"></div>
+<div class="h-1 flex-1 rounded bg-surface-variant"></div>
+<div class="h-1 flex-1 rounded bg-quadrant-singularity"></div>
+<div class="h-1 flex-1 rounded bg-surface-variant"></div>
+<div class="h-1 flex-1 rounded bg-surface-variant"></div>
+</div>
+</div>
+<!-- Tile 2: Dual-Pole Balance -->
+<div class="p-space-sm rounded-xl bg-surface-glass-subtle border border-border-glass flex flex-col justify-between">
+<div>
+<div class="w-7 h-7 rounded-md bg-surface-variant/80 flex items-center justify-center text-quadrant-collectivity mb-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="balance">balance</span>
+</div>
+<h3 class="font-label-action text-label-action text-text-primary">Dual-Pole Axis</h3>
+<p class="font-body-compact text-body-compact text-text-secondary mt-1">
+              Equilibrium tracking countering bias between opposing cardinal tensions.
+            </p>
+</div>
+<!-- Dual pole mini progress bar indicator -->
+<div class="w-full bg-surface-variant h-1.5 rounded-full overflow-hidden flex relative mt-3">
+<div class="w-1/2 flex justify-end">
+<div class="w-2/3 h-full bg-quadrant-regularity rounded-l-full"></div>
+</div>
+<div class="w-[2px] h-full bg-text-primary z-10"></div>
+<div class="w-1/2">
+<div class="w-1/4 h-full bg-quadrant-liberty rounded-r-full"></div>
+</div>
+</div>
+</div>
+<!-- Tile 3 (Full Width): 4 Cardinal Luminary Quadrants -->
+<div class="col-span-2 p-space-sm rounded-xl bg-surface-glass-subtle border border-border-glass">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-action text-label-action text-text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="radar">radar</span>
+              The 4 Cardinal Poles
+            </span>
+<span class="font-mono-code-tag text-[10px] text-text-muted">48 ARCHETYPES</span>
+</div>
+<div class="grid grid-cols-4 gap-1 text-center pt-1">
+<div class="p-1.5 rounded bg-surface-glass-elevated border border-quadrant-singularity/30">
+<span class="font-mono-code-tag text-[9px] text-quadrant-singularity block">SINGULARITY</span>
+<span class="text-[10px] text-text-secondary">Ego &amp; Will</span>
+</div>
+<div class="p-1.5 rounded bg-surface-glass-elevated border border-quadrant-liberty/30">
+<span class="font-mono-code-tag text-[9px] text-quadrant-liberty block">LIBERTY</span>
+<span class="text-[10px] text-text-secondary">Chaos &amp; Flux</span>
+</div>
+<div class="p-1.5 rounded bg-surface-glass-elevated border border-quadrant-collectivity/30">
+<span class="font-mono-code-tag text-[9px] text-quadrant-collectivity block">COLLECTIVITY</span>
+<span class="text-[10px] text-text-secondary">Tribe &amp; Unity</span>
+</div>
+<div class="p-1.5 rounded bg-surface-glass-elevated border border-quadrant-regularity/30">
+<span class="font-mono-code-tag text-[9px] text-quadrant-regularity block">REGULARITY</span>
+<span class="text-[10px] text-text-secondary">Law &amp; Order</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky Primary Action Zone -->
+<section class="flex flex-col gap-space-xs pt-space-xs pb-4">
+<button class="w-full h-14 rounded-xl bg-gradient-to-r from-quadrant-singularity to-quadrant-singularity-deep text-text-primary font-label-action text-label-action flex items-center justify-center gap-2 shadow-[0_0_24px_rgba(99,102,241,0.4)] hover:shadow-[0_0_32px_rgba(99,102,241,0.6)] active:scale-[0.98] transition-all duration-200" type="button">
+<span>Begin Assessment</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full h-11 rounded-xl bg-surface-glass-subtle hover:bg-surface-glass-elevated border border-border-glass hover:border-border-glass-active text-text-secondary hover:text-text-primary font-label-action text-body-compact flex items-center justify-center gap-1.5 transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="menu_book">menu_book</span>
+<span>Explore Archetypes Codex</span>
+</button>
+<div class="flex items-center justify-center gap-2 mt-1">
+<span class="material-symbols-outlined text-text-muted text-[14px]" data-icon="lock">lock</span>
+<span class="font-mono-code-tag text-[10px] text-text-muted">ZERO DATA HARVESTING • ANONYMOUS INTROSPECTION</span>
+</div>
+</section>
+</main>
+<!-- Shared BottomNavBar Component -->
+<!-- Active state mapped strictly to 'Compass' tab per JSON active classes and intent -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-space-sm py-space-xs max-w-screen-sm mx-auto bg-surface-glass-subtle backdrop-blur-md border-t border-border-glass shadow-[0_-8px_32px_0_rgba(0,0,0,0.37)]">
+<!-- Tab 1: Compass (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-surface-glass-elevated border border-border-glass-active text-text-primary rounded-xl px-space-sm py-space-2xs shadow-[0_0_16px_var(--quadrant-singularity-glow)] active:scale-[0.95] transition-transform duration-150 ease-out" href="#compass">
+<span class="material-symbols-outlined text-[20px] text-quadrant-singularity" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-mono-code-tag text-mono-code-tag mt-0.5">Compass</span>
+</a>
+<!-- Tab 2: Archetypes (INACTIVE) -->
+<a class="flex flex-col items-center justify-center text-text-muted hover:bg-surface-glass-elevated hover:text-text-primary rounded-xl px-space-sm py-space-2xs active:scale-[0.95] transition-all duration-150 ease-out" href="#archetypes">
+<span class="material-symbols-outlined text-[20px]" data-icon="psychology">psychology</span>
+<span class="font-mono-code-tag text-mono-code-tag mt-0.5">Archetypes</span>
+</a>
+<!-- Tab 3: Telemetry (INACTIVE) -->
+<a class="flex flex-col items-center justify-center text-text-muted hover:bg-surface-glass-elevated hover:text-text-primary rounded-xl px-space-sm py-space-2xs active:scale-[0.95] transition-all duration-150 ease-out" href="#telemetry">
+<span class="material-symbols-outlined text-[20px]" data-icon="insights">insights</span>
+<span class="font-mono-code-tag text-mono-code-tag mt-0.5">Telemetry</span>
+</a>
+<!-- Tab 4: Profile (INACTIVE) -->
+<a class="flex flex-col items-center justify-center text-text-muted hover:bg-surface-glass-elevated hover:text-text-primary rounded-xl px-space-sm py-space-2xs active:scale-[0.95] transition-all duration-150 ease-out" href="#profile">
+<span class="material-symbols-outlined text-[20px]" data-icon="account_circle">account_circle</span>
+<span class="font-mono-code-tag text-mono-code-tag mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Interactive Logic for Mode Selection Selection Toggle -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const modeCards = document.querySelectorAll('label:has(input[name="diagnostic_mode"])');
+      modeCards.forEach(card => {
+        card.addEventListener('click', () => {
+          modeCards.forEach(c => {
+            c.classList.remove('border-2', 'border-quadrant-singularity', 'shadow-[0_0_24px_var(--quadrant-singularity-glow)]');
+            c.classList.add('border', 'border-border-glass');
+            const pip = c.querySelector('input + div div:last-child div');
+            if (pip) pip.className = 'w-2.5 h-2.5 rounded-full bg-transparent';
+          });
+
+          card.classList.remove('border', 'border-border-glass');
+          card.classList.add('border-2', 'border-quadrant-singularity', 'shadow-[0_0_24px_var(--quadrant-singularity-glow)]');
+          const currentPip = card.querySelector('input + div div:last-child div');
+          if (currentPip) currentPip.className = 'w-2.5 h-2.5 rounded-full bg-quadrant-singularity shadow-[0_0_8px_#6366F1]';
+        });
+      });
+    });
+  </script>
+</body></html>

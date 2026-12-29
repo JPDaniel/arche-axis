@@ -1,0 +1,427 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Archetypal Compass - Roda Arquetípica</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@600;700;800&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "quadrant-collectivity-deep": "#059669",
+            "on-primary-container": "#0d0096",
+            "primary-fixed-dim": "#c0c1ff",
+            "on-primary-fixed": "#07006c",
+            "border-glass-active": "rgba(255, 255, 255, 0.20)",
+            "inverse-on-surface": "#2c3039",
+            "surface-variant": "#31353e",
+            "on-surface-variant": "#c7c4d7",
+            "secondary": "#ffb95f",
+            "on-secondary-fixed-variant": "#653e00",
+            "text-secondary": "#94A3B8",
+            "secondary-container": "#ee9800",
+            "pole-grounded": "#10B981",
+            "surface-glass-subtle": "rgba(26, 34, 52, 0.65)",
+            "quadrant-singularity-deep": "#4F46E5",
+            "inverse-primary": "#494bd6",
+            "surface-container-high": "#262a33",
+            "tertiary-fixed-dim": "#4edea3",
+            "text-muted": "#64748B",
+            "pole-magnetic": "#EC4899",
+            "on-secondary": "#472a00",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "on-tertiary": "#003824",
+            "on-tertiary-container": "#000703",
+            "surface-glass-elevated": "#232E45",
+            "surface-container-low": "#181c24",
+            "tertiary-container": "#00885d",
+            "pole-heritage": "#6366F1",
+            "on-secondary-fixed": "#2a1700",
+            "pole-assertive": "#EF4444",
+            "primary-container": "#8083ff",
+            "inverse-surface": "#dfe2ee",
+            "quadrant-collectivity-glow": "rgba(16, 185, 129, 0.25)",
+            "primary": "#c0c1ff",
+            "secondary-fixed-dim": "#ffb95f",
+            "on-surface": "#dfe2ee",
+            "primary-fixed": "#e1e0ff",
+            "outline": "#908fa0",
+            "quadrant-liberty-deep": "#D97706",
+            "tertiary": "#4edea3",
+            "quadrant-collectivity": "#10B981",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#5b3800",
+            "on-error": "#690005",
+            "pole-intuitive": "#8B5CF6",
+            "surface-dim": "#0f131c",
+            "quadrant-regularity-glow": "rgba(6, 182, 212, 0.25)",
+            "surface-container-lowest": "#0a0e16",
+            "quadrant-regularity": "#06B6D4",
+            "surface-bright": "#353942",
+            "surface-container": "#1c2028",
+            "on-error-container": "#ffdad6",
+            "background": "#0f131c",
+            "surface-container-highest": "#31353e",
+            "canvas-base": "#0B0F17",
+            "on-primary": "#1000a9",
+            "quadrant-singularity-glow": "rgba(99, 102, 241, 0.25)",
+            "text-primary": "#F8FAFC",
+            "quadrant-regularity-deep": "#0891B2",
+            "canvas-elevated": "#111827",
+            "on-tertiary-fixed": "#002113",
+            "quadrant-liberty-glow": "rgba(245, 158, 11, 0.25)",
+            "quadrant-liberty": "#F59E0B",
+            "error": "#ffb4ab",
+            "quadrant-singularity": "#6366F1",
+            "border-glass": "rgba(255, 255, 255, 0.08)",
+            "pole-vanguard": "#F59E0B",
+            "pole-empirical": "#06B6D4",
+            "surface-tint": "#c0c1ff",
+            "pole-receptive": "#3B82F6",
+            "on-tertiary-fixed-variant": "#005236",
+            "secondary-fixed": "#ffddb8",
+            "error-container": "#93000a",
+            "outline-variant": "#464554",
+            "surface": "#0f131c",
+            "on-background": "#dfe2ee"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.75rem",
+            "margin-lg": "2.5rem",
+            "margin-md": "1.5rem",
+            "space-2xl": "3rem",
+            "space-2xs": "0.25rem",
+            "gutter-sm": "0.75rem",
+            "margin": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "space-xs": "0.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "mono-code-tag": ["Space Mono"],
+            "question-statement-mobile": ["Inter"],
+            "body-regular": ["Inter"],
+            "label-action": ["Inter"],
+            "question-statement": ["Inter"],
+            "body-medium": ["Inter"],
+            "mono-vector": ["Space Mono"],
+            "mono-metric": ["Space Mono"],
+            "headline-section": ["Outfit"],
+            "display-hero": ["Outfit"],
+            "headline-archetype": ["Outfit"],
+            "display-hero-mobile": ["Outfit"],
+            "body-compact": ["Inter"]
+          },
+          "fontSize": {
+            "mono-code-tag": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "400" }],
+            "question-statement-mobile": ["17px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-regular": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-action": ["14px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "question-statement": ["19px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-medium": ["15px", { "lineHeight": "22px", "fontWeight": "500" }],
+            "mono-vector": ["13px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "mono-metric": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-section": ["22px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "display-hero": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-archetype": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "display-hero-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+            "body-compact": ["13px", { "lineHeight": "18px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    @keyframes celestial-pulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 0.9;
+        filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.8));
+      }
+      50% {
+        transform: scale(1.35);
+        opacity: 0.4;
+        filter: drop-shadow(0 0 20px rgba(245, 158, 11, 0.9));
+      }
+    }
+    .pulsing-beacon {
+      animation: celestial-pulse 2.8s infinite ease-in-out;
+      transform-origin: 260px 145px;
+    }
+  </style>
+</head>
+<body class="bg-canvas-base text-text-primary antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container relative overflow-x-hidden pb-space-2xl">
+<!-- Ambient Radiant Cardinal Halos (Level 0 Canvas Base) -->
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-screen-sm h-screen pointer-events-none z-0 overflow-hidden">
+<!-- North: Singularity (Indigo) -->
+<div class="absolute top-10 left-1/2 -translate-x-1/2 w-72 h-72 bg-quadrant-singularity-deep rounded-full blur-[110px] opacity-[0.16]"></div>
+<!-- East: Liberty (Amber) -->
+<div class="absolute top-48 right-[-50px] w-64 h-64 bg-quadrant-liberty-deep rounded-full blur-[100px] opacity-[0.14]"></div>
+<!-- South: Collectivity (Emerald) -->
+<div class="absolute bottom-24 left-1/2 -translate-x-1/2 w-64 h-64 bg-quadrant-collectivity-deep rounded-full blur-[110px] opacity-[0.12]"></div>
+<!-- West: Regularity (Cyan) -->
+<div class="absolute top-64 left-[-60px] w-60 h-60 bg-quadrant-regularity-deep rounded-full blur-[100px] opacity-[0.13]"></div>
+</div>
+<!-- Shared Component: TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-space-md py-space-xs max-w-screen-sm mx-auto left-0 right-0 bg-surface-glass-subtle dark:bg-surface-glass-subtle backdrop-blur-md shadow-[0_8px_32px_0_rgba(0,0,0,0.37)]">
+<button aria-label="Go back" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-surface-variant dark:hover:bg-surface-variant active:scale-[0.98] transition-all duration-200 ease-out text-text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex flex-col items-center"><span class="font-headline-section text-headline-section text-text-primary dark:text-text-primary tracking-tight font-bold">Archetypal Compass</span>
+<span class="font-body-compact text-[11px] text-primary tracking-wider uppercase font-medium">Telemetry Live</span></div>
+<div class="flex items-center gap-space-2xs"><span class="px-space-xs py-space-2xs rounded-full border border-border-glass bg-surface-glass-elevated font-body-compact text-[11px] font-medium text-secondary">
+        Quick
+      </span></div>
+</header>
+<!-- Main Content Viewport -->
+<main class="relative z-10 w-full max-w-screen-sm mx-auto px-space-md pt-20 flex flex-col gap-space-md">
+<!-- Screen Title & Telemetry Header Block -->
+<section class="flex flex-col items-center text-center mt-space-xs">
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-glass-elevated border border-border-glass shadow-inner mb-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-quadrant-liberty animate-ping"></span>
+<span class="font-body-compact text-[11px] text-text-secondary tracking-wide uppercase font-medium">Vector: [N: <span class="font-mono-metric text-[12px] text-primary font-bold">84.2%</span>, E: <span class="font-mono-metric text-[12px] text-primary font-bold">62.1%</span>]</span></div>
+<h1 class="font-headline-section text-headline-section text-text-primary tracking-tight font-bold">
+        The Compass Wheel
+      </h1>
+<p class="font-body-compact text-body-compact text-text-secondary mt-0.5">
+        Your Radial Psyche Mapping
+      </p>
+</section>
+<!-- Hero Visual: Archetypal Compass Wheel ('Roda Arquetípica') Visualizer -->
+<section class="relative w-full aspect-square max-w-[370px] mx-auto rounded-3xl bg-surface-glass-subtle backdrop-blur-xl border border-border-glass shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] p-space-sm flex items-center justify-center overflow-hidden">
+<!-- Coordinate Crosshair Indicators on background -->
+<div class="absolute inset-x-4 top-1/2 h-[1px] bg-white/10 pointer-events-none"></div>
+<div class="absolute inset-y-4 left-1/2 w-[1px] bg-white/10 pointer-events-none"></div>
+<!-- Cardinal Quadrant Badges inside the frame corners -->
+<div class="absolute top-2.5 left-1/2 -translate-x-1/2 flex items-center gap-1"><span class="font-body-compact text-[11px] text-quadrant-singularity font-semibold tracking-wider">N · SINGULARITY</span></div>
+<div class="absolute right-2.5 top-1/2 -translate-y-1/2 [writing-mode:vertical-rl] flex items-center gap-1 rotate-180"><span class="font-body-compact text-[11px] text-quadrant-liberty font-semibold tracking-wider">E · LIBERTY</span></div>
+<div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex items-center gap-1"><span class="font-body-compact text-[11px] text-quadrant-collectivity font-semibold tracking-wider">S · COLLECTIVITY</span></div>
+<div class="absolute left-2.5 top-1/2 -translate-y-1/2 [writing-mode:vertical-rl] flex items-center gap-1"><span class="font-body-compact text-[11px] text-quadrant-regularity font-semibold tracking-wider">W · REGULARITY</span></div>
+<!-- High-Precision Radial Compass SVG Canvas -->
+<svg class="w-full h-full" fill="none" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<!-- Gradient for quadrant outer borders -->
+<linearGradient gradientUnits="userSpaceOnUse" id="singularityGlow" x1="200" x2="380" y1="20" y2="200">
+<stop offset="0%" stop-color="#6366F1" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#F59E0B" stop-opacity="0.8"></stop>
+</linearGradient>
+<radialGradient cx="50%" cy="50%" id="beaconGlow" r="50%">
+<stop offset="0%" stop-color="#F59E0B" stop-opacity="1"></stop>
+<stop offset="40%" stop-color="#6366F1" stop-opacity="0.7"></stop>
+<stop offset="100%" stop-color="#6366F1" stop-opacity="0"></stop>
+</radialGradient>
+<filter height="160%" id="glowFilter" width="160%" x="-30%" y="-30%">
+<feGaussianBlur result="blur" stdDeviation="6"></feGaussianBlur>
+<feComposite in="SourceGraphic" in2="blur" operator="over"></feComposite>
+</filter>
+</defs>
+<!-- Outer Degree Track & Intensity Threshold Rings -->
+<circle cx="200" cy="200" r="172" stroke="rgba(255,255,255,0.06)" stroke-width="1"></circle>
+<circle cx="200" cy="200" r="158" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 3" stroke-width="1.5"></circle>
+<circle cx="200" cy="200" r="118" stroke="rgba(255,255,255,0.09)" stroke-width="1"></circle>
+<!-- Mid: Leaning Ring -->
+<circle cx="200" cy="200" r="76" stroke="rgba(255,255,255,0.08)" stroke-dasharray="2 4" stroke-width="1"></circle>
+<!-- Center: Balance Core Ring -->
+<circle cx="200" cy="200" r="34" stroke="rgba(255,255,255,0.14)" stroke-width="1"></circle>
+<circle cx="200" cy="200" fill="rgba(255,255,255,0.4)" r="3"></circle>
+<!-- 4 Quadrant Tinted Quarter Arcs (Outer Perimeter Rim) -->
+<!-- North-East Quadrant: Singularity to Liberty -->
+<path d="M 200 42 A 158 158 0 0 1 358 200" fill="none" stroke="url(#singularityGlow)" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- South-East Quadrant: Liberty to Collectivity -->
+<path d="M 358 200 A 158 158 0 0 1 200 358" fill="none" stroke="#10B981" stroke-opacity="0.4" stroke-width="1.5"></path>
+<!-- South-West Quadrant: Collectivity to Regularity -->
+<path d="M 200 358 A 158 158 0 0 1 42 200" fill="none" stroke="#06B6D4" stroke-opacity="0.3" stroke-width="1.5"></path>
+<!-- North-West Quadrant: Regularity to Singularity -->
+<path d="M 42 200 A 158 158 0 0 1 200 42" fill="none" stroke="#6366F1" stroke-opacity="0.35" stroke-width="1.5"></path>
+<!-- 12 Radial Spoke Lines (01A through 12A) -->
+<!-- Spoke 12A (0° / North) -->
+<line stroke="rgba(99, 102, 241, 0.45)" stroke-width="1.5" x1="200" x2="200" y1="200" y2="46"></line>
+<!-- Spoke 01A (30°) -->
+<line stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" x1="200" x2="277" y1="200" y2="66"></line>
+<!-- Spoke 02A (60°) ACTIVE SPOKE -->
+<line filter="url(#glowFilter)" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="2" x1="200" x2="333.3" y1="200" y2="123"></line>
+<!-- Spoke 03A (90° / East) -->
+<line stroke="rgba(245, 158, 11, 0.45)" stroke-width="1.5" x1="200" x2="354" y1="200" y2="200"></line>
+<!-- Spoke 04A (120°) -->
+<line stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" x1="200" x2="333.3" y1="200" y2="277"></line>
+<!-- Spoke 05A (150°) -->
+<line stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" x1="200" x2="277" y1="200" y2="334"></line>
+<!-- Spoke 06A (180° / South) -->
+<line stroke="rgba(16, 185, 129, 0.4)" stroke-width="1.5" x1="200" x2="200" y1="200" y2="354"></line>
+<!-- Spoke 07A (210°) -->
+<line stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" x1="200" x2="123" y1="200" y2="334"></line>
+<!-- Spoke 08A (240°) -->
+<line stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" x1="200" x2="66.7" y1="200" y2="277"></line>
+<!-- Spoke 09A (270° / West) -->
+<line stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.5" x1="200" x2="46" y1="200" y2="200"></line>
+<!-- Spoke 10A (300°) -->
+<line stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" x1="200" x2="66.7" y1="200" y2="123"></line>
+<!-- Spoke 11A (330°) -->
+<line stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" x1="200" x2="123" y1="200" y2="66"></line>
+<!-- 12 Monospace Spoke Code Tags & Nodes -->
+<!-- 12A Sovereign -->
+<circle cx="200" cy="46" fill="#6366F1" r="3"></circle>
+<text fill="#c0c1ff" font-family="Space Mono" font-size="8.5" font-weight="700" text-anchor="middle" x="200" y="38">12A</text>
+<!-- 01A Pioneer -->
+<circle cx="277" cy="66" fill="rgba(255,255,255,0.4)" r="2.5"></circle>
+<text fill="#94A3B8" font-family="Space Mono" font-size="8" text-anchor="middle" x="286" y="60">01A</text>
+<!-- 02A Creator / Alchemist (Active High Intensity) -->
+<circle cx="333.3" cy="123" fill="#F59E0B" filter="url(#glowFilter)" r="4.5"></circle>
+<text fill="#F59E0B" font-family="Space Mono" font-size="9" font-weight="700" text-anchor="start" x="349" y="122">02A*</text>
+<!-- 03A Rebel / Liberty -->
+<circle cx="354" cy="200" fill="#F59E0B" r="3"></circle>
+<text fill="#F59E0B" font-family="Space Mono" font-size="8" text-anchor="start" x="368" y="203">03A</text>
+<!-- 04A Explorer -->
+<circle cx="333.3" cy="277" fill="rgba(255,255,255,0.3)" r="2.5"></circle>
+<text fill="#64748B" font-family="Space Mono" font-size="8" text-anchor="middle" x="345" y="286">04A</text>
+<!-- 05A Mystic -->
+<circle cx="277" cy="334" fill="rgba(255,255,255,0.3)" r="2.5"></circle>
+<text fill="#64748B" font-family="Space Mono" font-size="8" text-anchor="middle" x="288" y="347">05A</text>
+<!-- 06A Healer / Collectivity -->
+<circle cx="200" cy="354" fill="#10B981" r="3"></circle>
+<text fill="#10B981" font-family="Space Mono" font-size="8" text-anchor="middle" x="200" y="371">06A</text>
+<!-- 07A Diplomat -->
+<circle cx="123" cy="334" fill="rgba(255,255,255,0.3)" r="2.5"></circle>
+<text fill="#64748B" font-family="Space Mono" font-size="8" text-anchor="middle" x="112" y="347">07A</text>
+<!-- 08A Guardian -->
+<circle cx="66.7" cy="277" fill="rgba(255,255,255,0.3)" r="2.5"></circle>
+<text fill="#64748B" font-family="Space Mono" font-size="8" text-anchor="end" x="54" y="287">08A</text>
+<!-- 09A Architect / Regularity -->
+<circle cx="46" cy="200" fill="#06B6D4" r="3"></circle>
+<text fill="#06B6D4" font-family="Space Mono" font-size="8" text-anchor="end" x="36" y="203">09A</text>
+<!-- 10A Sage -->
+<circle cx="66.7" cy="123" fill="rgba(255,255,255,0.3)" r="2.5"></circle>
+<text fill="#64748B" font-family="Space Mono" font-size="8" text-anchor="end" x="55" y="121">10A</text>
+<!-- 11A Strategist -->
+<circle cx="123" cy="66" fill="rgba(255,255,255,0.3)" r="2.5"></circle>
+<text fill="#94A3B8" font-family="Space Mono" font-size="8" text-anchor="middle" x="114" y="58">11A</text>
+<!-- Active User Computed Coordinate Reticle (Singularity-Liberty Vector) -->
+<!-- Center datum is 200,200. N=84.2%, E=62.1% maps to x=262, y=142 -->
+<g class="pulsing-beacon">
+<circle cx="260" cy="145" fill="url(#beaconGlow)" r="24"></circle>
+<circle cx="260" cy="145" r="14" stroke="#F59E0B" stroke-dasharray="3 3" stroke-width="1.5"></circle>
+</g>
+<!-- Static Reticle Anchor -->
+<circle cx="260" cy="145" fill="#F8FAFC" r="5" stroke="#6366F1" stroke-width="2"></circle>
+<line stroke="#F8FAFC" stroke-opacity="0.8" stroke-width="1" x1="250" x2="270" y1="145" y2="145"></line>
+<line stroke="#F8FAFC" stroke-opacity="0.8" stroke-width="1" x1="260" x2="260" y1="135" y2="155"></line>
+</svg>
+<!-- Center Orbit Intensity Zone Key Indicator -->
+<div class="absolute bottom-2 right-3 flex items-center gap-1 font-mono-code-tag text-[9px] text-text-muted"><span class="w-1.5 h-1.5 rounded-full bg-quadrant-liberty"></span>
+<span class="font-body-compact text-[10px] text-text-muted tracking-wider uppercase font-medium">Zone: Strong</span></div>
+</section>
+<!-- Quadrant Energy Breakdown Chips -->
+<section class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between px-space-2xs"><span class="font-body-compact text-[11px] font-semibold text-text-secondary uppercase tracking-wider">Quadrant Energy Metrics</span>
+<span class="font-body-compact text-[11px] text-text-muted">SUM <span class="font-mono-metric text-[12px] text-primary font-bold">226%</span> VECTOR</span></div>
+<!-- 4 Cardinal Chips Grid -->
+<div class="grid grid-cols-2 gap-space-xs"><!-- Singularity Chip -->
+<div class="p-space-xs rounded-xl bg-surface-glass-subtle backdrop-blur-md border border-border-glass flex items-center justify-between shadow-[0_0_16px_var(--quadrant-singularity-glow)]">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-quadrant-singularity shadow-[0_0_8px_#6366F1]"></span>
+<div class="flex flex-col">
+<span class="font-body-compact text-body-compact text-text-primary font-medium">Singularity</span>
+<span class="font-body-compact text-[10px] text-text-muted tracking-wider uppercase">North Pole</span>
+</div>
+</div>
+<span class="font-mono-metric text-[16px] text-primary font-bold">84.2%</span>
+</div>
+<!-- Liberty Chip -->
+<div class="p-space-xs rounded-xl bg-surface-glass-subtle backdrop-blur-md border border-border-glass flex items-center justify-between shadow-[0_0_16px_var(--quadrant-liberty-glow)]">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-quadrant-liberty shadow-[0_0_8px_#F59E0B]"></span>
+<div class="flex flex-col">
+<span class="font-body-compact text-body-compact text-text-primary font-medium">Liberty</span>
+<span class="font-body-compact text-[10px] text-text-muted tracking-wider uppercase">East Pole</span>
+</div>
+</div>
+<span class="font-mono-metric text-[16px] text-quadrant-liberty font-bold">62.5%</span>
+</div>
+<!-- Collectivity Chip -->
+<div class="p-space-xs rounded-xl bg-surface-glass-subtle backdrop-blur-md border border-border-glass flex items-center justify-between opacity-80">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-quadrant-collectivity"></span>
+<div class="flex flex-col">
+<span class="font-body-compact text-body-compact text-text-primary font-medium">Collectivity</span>
+<span class="font-body-compact text-[10px] text-text-muted tracking-wider uppercase">South Pole</span>
+</div>
+</div>
+<span class="font-mono-metric text-[16px] text-text-secondary font-bold">38.0%</span>
+</div>
+<!-- Regularity Chip -->
+<div class="p-space-xs rounded-xl bg-surface-glass-subtle backdrop-blur-md border border-border-glass flex items-center justify-between opacity-85">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-quadrant-regularity"></span>
+<div class="flex flex-col">
+<span class="font-body-compact text-body-compact text-text-primary font-medium">Regularity</span>
+<span class="font-body-compact text-[10px] text-text-muted tracking-wider uppercase">West Pole</span>
+</div>
+</div>
+<span class="font-mono-metric text-[16px] text-text-secondary font-bold">41.3%</span>
+</div></div>
+</section>
+<!-- Quick Archetype Preview Card -->
+<section class="rounded-2xl bg-surface-glass-elevated border border-border-glass-active p-space-md shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] relative overflow-hidden flex flex-col gap-space-sm mb-4">
+<!-- Ambient Top Gradient Accent Line -->
+<div class="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-quadrant-singularity via-secondary to-quadrant-liberty"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1"><span class="px-2 py-0.5 rounded-md bg-quadrant-singularity/20 text-primary font-body-compact text-[11px] font-semibold tracking-wide">
+              NODE <span class="font-mono-metric text-[11px]">02A</span>
+            </span>
+<span class="font-body-compact text-[10px] text-text-muted uppercase tracking-wider font-medium">Primary Dominant</span></div>
+<h2 class="font-headline-section text-[20px] leading-tight text-text-primary font-bold">
+            The Visionary Alchemist
+          </h2>
+</div>
+<div class="w-11 h-11 rounded-xl bg-canvas-base border border-border-glass flex items-center justify-center text-secondary shadow-inner">
+<span class="material-symbols-outlined text-[24px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<p class="font-body-compact text-body-compact text-text-secondary">
+        Operating at the apex of Singularity and Liberty. You transform raw intuitive anomalies into tangible creative paradigms with acute cognitive sovereignty.
+      </p>
+<!-- Primary Action Button -->
+<button class="w-full mt-1 py-space-sm px-space-md rounded-xl bg-gradient-to-r from-quadrant-singularity-deep to-primary-container hover:brightness-110 active:scale-[0.98] transition-all text-text-primary font-label-action text-label-action flex items-center justify-center gap-2 shadow-[0_0_20px_var(--quadrant-singularity-glow)]">
+<span class="">View Full Diagnosis</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</section>
+</main>
+<!-- Shared Component: BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-space-sm py-space-xs max-w-screen-sm mx-auto left-0 right-0 bg-surface-glass-subtle dark:bg-surface-glass-subtle backdrop-blur-md shadow-[0_-8px_32px_0_rgba(0,0,0,0.37)]"><!-- Item 1: Compass (ACTIVE) -->
+<button class="flex flex-col items-center justify-center bg-surface-glass-elevated dark:bg-surface-glass-elevated border border-border-glass-active dark:border-border-glass-active text-text-primary dark:text-text-primary rounded-xl px-space-sm py-space-2xs shadow-[0_0_16px_var(--quadrant-singularity-glow)] transition-all">
+<span class="material-symbols-outlined text-[20px] text-primary" data-icon="explore">explore</span>
+<span class="font-body-compact text-[11px] font-medium text-text-primary mt-0.5">Compass</span>
+</button>
+<!-- Item 2: Archetypes -->
+<button class="flex flex-col items-center justify-center text-text-muted dark:text-text-muted px-space-sm py-space-2xs hover:text-text-primary active:scale-[0.95] transition-all">
+<span class="material-symbols-outlined text-[20px]" data-icon="psychology">psychology</span>
+<span class="font-body-compact text-[11px] font-medium mt-0.5">Archetypes</span>
+</button>
+<!-- Item 3: Telemetry -->
+<button class="flex flex-col items-center justify-center text-text-muted dark:text-text-muted px-space-sm py-space-2xs hover:text-text-primary active:scale-[0.95] transition-all">
+<span class="material-symbols-outlined text-[20px]" data-icon="insights">insights</span>
+<span class="font-body-compact text-[11px] font-medium mt-0.5">Telemetry</span>
+</button>
+<!-- Item 4: Profile -->
+<button class="flex flex-col items-center justify-center text-text-muted dark:text-text-muted px-space-sm py-space-2xs hover:text-text-primary active:scale-[0.95] transition-all">
+<span class="material-symbols-outlined text-[20px]" data-icon="account_circle">account_circle</span>
+<span class="font-body-compact text-[11px] font-medium mt-0.5">Profile</span>
+</button></nav>
+
+
+</body></html>

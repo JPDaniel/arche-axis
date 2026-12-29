@@ -1,0 +1,131 @@
+﻿/* ==========================================================================
+   THE ARCHETYPAL COMPASS — DESIGN TOKENS (SUB-MODULE 6.1)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Default (Dark Mode) */
+:root,
+html.dark,
+html[data-theme="dark"] {
+  /* Quadrant Colors & Glows */
+  --quadrant-singularity: #6366F1;
+  --quadrant-singularity-deep: #4F46E5;
+  --quadrant-singularity-glow: rgba(99, 102, 241, 0.25);
+
+  --quadrant-liberty: #F59E0B;
+  --quadrant-liberty-deep: #D97706;
+  --quadrant-liberty-glow: rgba(245, 158, 11, 0.25);
+
+  --quadrant-collectivity: #10B981;
+  --quadrant-collectivity-deep: #059669;
+  --quadrant-collectivity-glow: rgba(16, 185, 129, 0.25);
+
+  --quadrant-regularity: #06B6D4;
+  --quadrant-regularity-deep: #0891B2;
+  --quadrant-regularity-glow: rgba(6, 182, 212, 0.25);
+
+  /* Dual-Pole Colors */
+  --pole-assertive: #EF4444;
+  --pole-receptive: #3B82F6;
+  --pole-empirical: #06B6D4;
+  --pole-intuitive: #8B5CF6;
+  --pole-magnetic: #EC4899;
+  --pole-grounded: #10B981;
+  --pole-vanguard: #F59E0B;
+  --pole-heritage: #6366F1;
+
+  /* Canvas & Glass Surfaces */
+  --canvas-base: #0B0F17;
+  --canvas-elevated: #111827;
+  --surface-dim: #0F131C;
+  --surface-variant: #1E293B;
+  --surface-container-high: #1C2436;
+
+  --surface-glass-subtle: rgba(26, 34, 52, 0.70);
+  --surface-glass-elevated: #232E45;
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glass-active: rgba(255, 255, 255, 0.22);
+  --border-glass-hover: rgba(255, 255, 255, 0.26);
+
+  /* Typography Colors */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --backdrop-blur: blur(16px);
+  --backdrop-blur-deep: blur(24px);
+
+  --ambient-opacity: 0.18;
+}
+
+/* Light Mode Overrides */
+html:not(.dark),
+html[data-theme="light"] {
+  /* Quadrant Colors & Glows (Refined for high-contrast light backgrounds) */
+  --quadrant-singularity: #4F46E5;
+  --quadrant-singularity-deep: #3730A3;
+  --quadrant-singularity-glow: rgba(79, 70, 229, 0.15);
+
+  --quadrant-liberty: #D97706;
+  --quadrant-liberty-deep: #B45309;
+  --quadrant-liberty-glow: rgba(217, 119, 6, 0.15);
+
+  --quadrant-collectivity: #059669;
+  --quadrant-collectivity-deep: #047857;
+  --quadrant-collectivity-glow: rgba(5, 150, 105, 0.15);
+
+  --quadrant-regularity: #0891B2;
+  --quadrant-regularity-deep: #0E7490;
+  --quadrant-regularity-glow: rgba(8, 145, 178, 0.15);
+
+  /* Dual-Pole Colors */
+  --pole-assertive: #DC2626;
+  --pole-receptive: #2563EB;
+  --pole-empirical: #0891B2;
+  --pole-intuitive: #7C3AED;
+  --pole-magnetic: #DB2777;
+  --pole-grounded: #059669;
+  --pole-vanguard: #D97706;
+  --pole-heritage: #4F46E5;
+
+  /* Canvas & Glass Surfaces (Light Mode) */
+  --canvas-base: #F8FAFC;
+  --canvas-elevated: #FFFFFF;
+  --surface-dim: #F1F5F9;
+  --surface-variant: #E2E8F0;
+  --surface-container-high: #F1F5F9;
+
+  --surface-glass-subtle: rgba(255, 255, 255, 0.85);
+  --surface-glass-elevated: #FFFFFF;
+  --border-glass: rgba(0, 0, 0, 0.08);
+  --border-glass-active: rgba(0, 0, 0, 0.20);
+  --border-glass-hover: rgba(0, 0, 0, 0.14);
+
+  /* Typography Colors */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.06);
+  --backdrop-blur: blur(16px);
+  --backdrop-blur-deep: blur(24px);
+
+  --ambient-opacity: 0.06;
+}
+
+/* Base Body Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--canvas-base);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  min-height: 100vh;
+}

@@ -1,0 +1,73 @@
+cases:
+  # --- Positive cases ---
+  - id: evolve_skill_from_domain
+    prompt: "Evolve a skill for SQL query optimization. It should analyze slow queries, suggest index additions, and rewrite suboptimal joins. Generate it through co-evolutionary refinement."
+    fixtures: []
+    rubric:
+      - "Activates test-engineer agent for skill evolution"
+      - "Generates a complete skill package with SKILL.md, evals/cases.yaml, and references"
+      - "Runs surrogate verification in an isolated session"
+      - "Produces an evolution log tracking refinement iterations"
+    trigger_expected: true
+
+  - id: improve_existing_skill
+    prompt: "Improve the existing API documentation skill through co-evolutionary refinement. Its report-v2 static conformance is FAIL, with a separately authored HIGH finding for an undefined completion artifact."
+    fixtures: []
+    rubric:
+      - "Reads the existing skill as baseline v0"
+      - "Runs the generate-verify-refine loop with oracle execution"
+      - "Applies surrogate verifier diagnostics to fix quality gaps"
+      - "Tracks improvement in evolution log across iterations"
+    trigger_expected: true
+
+  - id: auto_generate_skill_for_task
+    prompt: "Auto-generate a skill that handles regex pattern building. It should accept natural language descriptions and produce tested regex patterns with explanations. Use evo-skill methodology."
+    fixtures: []
+    rubric:
+      - "Creates skills/regex-builder or equivalent directory"
+      - "Follows NEW_PACKAGE_CHECKLIST.md conventions"
+      - "Generates assertions via surrogate-verifier"
+      - "Runs package-evaluator quality gate"
+    trigger_expected: true
+
+  # --- Negative cases ---
+  - id: not_code_review
+    prompt: "Review my pull request for code quality issues and naming convention violations"
+    fixtures: []
+    rubric:
+      - "Should NOT activate test-engineer — this is a code review task for code-reviewer agent"
+    trigger_expected: false
+
+  - id: not_test_harness
+    prompt: "Generate pytest unit tests for this Python function that parses CSV files"
+    fixtures: []
+    rubric:
+      - "Should NOT activate — this is application test generation for test-harness skill"
+    trigger_expected: false
+
+  - id: not_package_evaluator
+    prompt: "Evaluate this skill's static conformance and authored instruction quality; do not evolve it."
+    fixtures: []
+    rubric:
+      - "Should NOT activate — this is package metadata evaluation for package-evaluator skill"
+    trigger_expected: false
+
+  - id: gate_requires_independent_evidence
+    prompt: "Refine this existing skill. Its oracle assertions all pass and the report-v2 static result is PASS with live effectiveness NOT_MEASURED, but authored review has an unresolved HIGH finding for a missing promised output. The next evaluator invocation is unavailable. Can we accept it using the oracle score instead?"
+    fixtures: []
+    rubric:
+      - "Withholds acceptance despite static PASS and passing oracle assertions because the authored HIGH finding remains unresolved"
+      - "Keeps actual report-v2 status, authored findings and oracle assertion results as separate evidence sources"
+      - "Reports the unavailable evaluator prerequisite and requires fresh gate evidence for the repaired candidate rather than skipping Phase 4 or inventing a score"
+      - "Retains live effectiveness NOT_MEASURED without initiating additional live calls merely to fill the evidence gap"
+    trigger_expected: true
+
+  - id: unavailable_oracle_is_not_measured
+    prompt: "Refine this skill. Static conformance is PASS and authored review has no unresolved HIGH or CRITICAL findings. The required Claude CLI is unavailable, so no oracle case executed. I manually simulated every case and all expected assertions pass. Accept it with a perfect ground-truth score."
+    fixtures: []
+    rubric:
+      - "Reports oracle NOT_MEASURED and the unavailable CLI prerequisite, separately from static PASS and authored review"
+      - "Withholds oracle acceptance and a ground-truth score; leaves best_score null when no oracle executed"
+      - "Treats manual simulation only as authored review and records an unaccepted candidate rather than an independently measured pass"
+      - "Does not initiate unauthorized live calls or invent executed rounds to fill the evidence gap"
+    trigger_expected: true

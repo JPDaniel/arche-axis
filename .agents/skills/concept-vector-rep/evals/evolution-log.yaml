@@ -1,0 +1,23 @@
+evolution_log:
+  skill_name: concept-vector-rep
+  paper:
+    title: "Concept Representations in Vector Space: Toward an Interdisciplinary Study of Meaning Variation"
+    author: "Simon Josef Durstewitz"
+    arxiv: "2610.25184v1"
+    code_repo: "https://github.com/simon-josef/conrep"
+  generated_date: "2026-10-23"
+  iterations:
+    - iteration: 1
+      phase: "intake_and_extraction"
+      status: "passed"
+      notes: "Extracted core mathematical models, 3 analytical avenues (sharedness, locating variation, subgroup deviation), synthetic sentence scaffolding, and dyadic Mantel/permutation tests from 20-page preprint."
+    - iteration: 2
+      phase: "verification_and_specification"
+      status: "passed"
+      notes: "Mapped paper concepts to skill architecture. Added failure mode mitigations (polysemy via WordNet synset count, non-uniform embedding space resolution, dyadic non-independence, RLHF variance collapse)."
+    - iteration: 3
+      phase: "executable_synthesis"
+      status: "passed"
+      notes: "Implemented complete pipeline reference script (conrep_pipeline.py), authored methodology reference, created source materials index, and authored 4 weighted eval cases."
+  convergence: true
+  score: 1.0

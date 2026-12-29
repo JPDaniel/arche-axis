@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Archetypal Compass - Assessment</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Outfit, Inter, Space Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "canvas-base": "#F8FAFC",
+            "canvas-elevated": "#FFFFFF",
+            "text-primary": "#0F172A",
+            "text-secondary": "#475569",
+            "text-muted": "#64748B",
+            "primary": "#4F46E5",
+            "quadrant-singularity": "#4F46E5",
+          },
+          fontFamily: {
+            outfit: ["Outfit", "sans-serif"],
+            inter: ["Inter", "sans-serif"],
+            mono: ["Space Mono", "monospace"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen font-inter antialiased selection:bg-indigo-100 selection:text-indigo-900">
+<!-- Fixed Top Header -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+<div class="max-w-md mx-auto px-4 h-14 flex items-center justify-between">
+<!-- Back Arrow Button -->
+<button aria-label="Return to previous screen" class="flex items-center justify-center w-9 h-9 rounded-xl bg-white border border-slate-200 text-slate-700 hover:text-slate-900 hover:border-slate-300 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<!-- Center Title -->
+<h1 class="font-outfit font-semibold text-[17px] text-slate-900 tracking-tight text-center">
+        Archetypal Compass
+      </h1>
+<!-- Right Mode Indicator -->
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-[11px] font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-indigo-600 animate-pulse"></span>
+<span>Quick Mode</span>
+</div>
+</div>
+</header>
+<!-- Main Viewport Container -->
+<div class="w-full max-w-md mx-auto min-h-screen bg-slate-50 flex flex-col justify-between pt-16 pb-8 px-4">
+<!-- Top Assessment Metadata & Progress -->
+<div class="pt-2 pb-3">
+<!-- Quadrant & Spoke Axis Code -->
+<div class="flex items-center justify-between mb-2.5">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-medium">
+<span class="material-symbols-outlined text-[15px] text-indigo-600">explore</span>
+<span class="tracking-wide">QUADRANT I: SINGULARITY (NORTH)</span>
+</div>
+<div class="text-xs text-slate-500 font-medium">
+          AXIS <span class="font-mono font-bold text-slate-700">01A</span>
+</div>
+</div>
+<!-- Progress Track Bar -->
+<div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden mb-2">
+<div class="h-full bg-indigo-600 rounded-full w-[58%] transition-all duration-300"></div>
+</div>
+<!-- Question Counter & Percentage -->
+<div class="flex items-center justify-between text-xs text-slate-500">
+<span>Question <span class="font-mono font-bold text-slate-800">07</span> of <span class="font-mono font-bold text-slate-800">12</span></span>
+<span class="text-indigo-600 font-medium"><span class="font-mono font-bold">58%</span> PROGRESS</span>
+</div>
+</div>
+<!-- Middle Content: Question Card + Likert Scale Options -->
+<main class="flex-1 flex flex-col justify-center py-2">
+<!-- Psychometric Statement Card -->
+<div class="bg-white border border-slate-200 shadow-sm rounded-2xl p-5 mb-4">
+<div class="text-xs font-semibold text-indigo-600 uppercase tracking-wider mb-2">
+          IDENTITY VECTOR • AUTONOMY POLARITY
+        </div>
+<p class="font-outfit text-slate-800 text-[18px] leading-relaxed font-medium">
+          "I often feel an innate pull to forge my own path, even when it completely deviates from established societal expectations."
+        </p>
+</div>
+<!-- 5-Point Likert Scale Selector -->
+<div aria-label="Likert Scale Response" class="space-y-2.5" role="radiogroup">
+<!-- Option 1: Strongly Disagree -->
+<div aria-checked="false" class="group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99] cursor-pointer transition-all shadow-sm" role="radio" tabindex="0">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center font-mono text-xs text-slate-600">1</span>
+<span class="text-[15px] font-normal text-slate-700">Strongly Disagree</span>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center"></div>
+</div>
+<!-- Option 2: Disagree -->
+<div aria-checked="false" class="group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99] cursor-pointer transition-all shadow-sm" role="radio" tabindex="0">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center font-mono text-xs text-slate-600">2</span>
+<span class="text-[15px] font-normal text-slate-700">Disagree</span>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center"></div>
+</div>
+<!-- Option 3: Neutral -->
+<div aria-checked="false" class="group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99] cursor-pointer transition-all shadow-sm" role="radio" tabindex="0">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center font-mono text-xs text-slate-600">3</span>
+<span class="text-[15px] font-normal text-slate-700">Neutral</span>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center"></div>
+</div>
+<!-- Option 4: Agree (SELECTED STATE) -->
+<div aria-checked="true" class="group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-indigo-50/70 border-2 border-indigo-600 text-indigo-950 font-medium active:scale-[0.99] cursor-pointer transition-all shadow-sm" role="radio" tabindex="0">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-indigo-600 text-white flex items-center justify-center font-mono text-xs font-bold shadow-xs">4</span>
+<span class="text-[15px] font-semibold text-indigo-950">Agree</span>
+</div>
+<div class="w-5 h-5 rounded-full bg-indigo-600 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[15px] font-bold">check</span>
+</div>
+</div>
+<!-- Option 5: Strongly Agree -->
+<div aria-checked="false" class="group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99] cursor-pointer transition-all shadow-sm" role="radio" tabindex="0">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center font-mono text-xs text-slate-600">5</span>
+<span class="text-[15px] font-normal text-slate-700">Strongly Agree</span>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center"></div>
+</div>
+</div>
+<!-- Keyboard Hint -->
+<p class="text-xs text-slate-400 text-center mt-3">
+        ⌨️ Use number keys [1–5] or tap to select
+      </p>
+</main>
+<!-- Bottom Actions & Sub-footer -->
+<footer class="pt-3">
+<!-- Buttons Row -->
+<div class="flex items-center gap-3 mb-3">
+<!-- Previous Button -->
+<button class="flex-1 bg-white border border-slate-200 text-slate-700 py-3 rounded-xl font-medium text-center shadow-sm hover:bg-slate-50 active:scale-95 transition-all text-sm flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+<span>Previous</span>
+</button>
+<!-- Next Statement Button -->
+<button class="flex-[2] bg-indigo-600 text-white py-3 rounded-xl font-medium text-center shadow-md hover:bg-indigo-700 active:scale-95 transition-all text-sm flex items-center justify-center gap-1.5" type="button">
+<span>Next Statement</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Sub-footer Row -->
+<div class="flex items-center justify-between text-xs text-slate-500 px-1">
+<span>SINGULARITY VECTOR: <span class="font-mono font-bold text-slate-700">7/12</span></span>
+<button class="hover:text-slate-800 transition-colors inline-flex items-center gap-1 text-slate-500">
+<span>💾 Save &amp; Exit</span>
+</button>
+</div>
+</footer>
+</div>
+<!-- Interactive Radio Selector Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const options = document.querySelectorAll('[role="radio"]');
+
+      options.forEach((opt, idx) => {
+        opt.addEventListener('click', () => {
+          options.forEach((o, i) => {
+            o.setAttribute('aria-checked', 'false');
+            o.className = "group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99] cursor-pointer transition-all shadow-sm";
+
+            const badge = o.querySelector('span:first-child');
+            if (badge) {
+              badge.className = "w-6 h-6 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center font-mono text-xs text-slate-600";
+            }
+
+            const label = o.querySelector('span:nth-child(2)');
+            if (label) {
+              label.className = "text-[15px] font-normal text-slate-700";
+            }
+
+            const checkWrapper = o.querySelector('div:last-child');
+            if (checkWrapper) {
+              checkWrapper.className = "w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center";
+              checkWrapper.innerHTML = '';
+            }
+          });
+
+          // Activate clicked item
+          opt.setAttribute('aria-checked', 'true');
+          opt.className = "group flex items-center justify-between w-full min-h-[52px] p-3.5 rounded-xl bg-indigo-50/70 border-2 border-indigo-600 text-indigo-950 font-medium active:scale-[0.99] cursor-pointer transition-all shadow-sm";
+
+          const activeBadge = opt.querySelector('span:first-child');
+          if (activeBadge) {
+            activeBadge.className = "w-6 h-6 rounded-full bg-indigo-600 text-white flex items-center justify-center font-mono text-xs font-bold shadow-xs";
+          }
+
+          const activeLabel = opt.querySelector('span:nth-child(2)');
+          if (activeLabel) {
+            activeLabel.className = "text-[15px] font-semibold text-indigo-950";
+          }
+
+          const activeCheck = opt.querySelector('div:last-child');
+          if (activeCheck) {
+            activeCheck.className = "w-5 h-5 rounded-full bg-indigo-600 flex items-center justify-center text-white";
+            activeCheck.innerHTML = '<span class="material-symbols-outlined text-[15px] font-bold">check</span>';
+          }
+        });
+      });
+
+      // Keyboard hotkeys 1-5
+      document.addEventListener('keydown', (e) => {
+        const num = parseInt(e.key, 10);
+        if (num >= 1 && num <= 5 && options[num - 1]) {
+          options[num - 1].click();
+        }
+      });
+    });
+  </script>
+</body></html>

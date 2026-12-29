@@ -1,0 +1,170 @@
+﻿[
+  {
+    "id": "alchemist",
+    "code": "01A",
+    "name": "Alchemist",
+    "quadrant": "Singularity",
+    "traits": ["Experimentation", "Adequacy", "Transformation"],
+    "vector": { "identity": 20.0, "order": 45.0, "action": 40.0, "cognition": 35.0, "expression": 35.0, "horizon": 15.0 },
+    "subArchetypes": [
+      { "id": "scientist", "code": "01B", "name": "Scientist", "vector": { "identity": 20.0, "order": 25.0, "action": 40.0, "cognition": 10.0, "expression": 70.0, "horizon": 15.0 } },
+      { "id": "futurist", "code": "01C", "name": "Futurist", "vector": { "identity": 20.0, "order": 55.0, "action": 35.0, "cognition": 25.0, "expression": 40.0, "horizon": 5.0 } },
+      { "id": "illusionist", "code": "01D", "name": "Illusionist", "vector": { "identity": 25.0, "order": 50.0, "action": 45.0, "cognition": 60.0, "expression": 10.0, "horizon": 25.0 } },
+      { "id": "shaman", "code": "01E", "name": "Shaman", "vector": { "identity": 15.0, "order": 60.0, "action": 60.0, "cognition": 90.0, "expression": 45.0, "horizon": 45.0 } }
+    ]
+  },
+  {
+    "id": "brave",
+    "code": "02A",
+    "name": "Brave",
+    "quadrant": "Singularity",
+    "traits": ["Impetus", "Courage", "Bravery"],
+    "vector": { "identity": 25.0, "order": 30.0, "action": 10.0, "cognition": 45.0, "expression": 25.0, "horizon": 40.0 },
+    "subArchetypes": [
+      { "id": "athlete", "code": "02B", "name": "Athlete", "vector": { "identity": 20.0, "order": 20.0, "action": 10.0, "cognition": 30.0, "expression": 35.0, "horizon": 35.0 } },
+      { "id": "combatant", "code": "02C", "name": "Combatant", "vector": { "identity": 35.0, "order": 25.0, "action": 5.0, "cognition": 40.0, "expression": 45.0, "horizon": 50.0 } },
+      { "id": "martyr", "code": "02D", "name": "Martyr", "vector": { "identity": 55.0, "order": 30.0, "action": 35.0, "cognition": 65.0, "expression": 40.0, "horizon": 60.0 } },
+      { "id": "protagonist", "code": "02E", "name": "Protagonist", "vector": { "identity": 20.0, "order": 35.0, "action": 15.0, "cognition": 45.0, "expression": 10.0, "horizon": 35.0 } }
+    ]
+  },
+  {
+    "id": "artist",
+    "code": "03A",
+    "name": "Artist",
+    "quadrant": "Singularity",
+    "traits": ["Imagination", "Creativity", "Enchantment"],
+    "vector": { "identity": 15.0, "order": 65.0, "action": 55.0, "cognition": 75.0, "expression": 15.0, "horizon": 25.0 },
+    "subArchetypes": [
+      { "id": "designer", "code": "03B", "name": "Designer", "vector": { "identity": 25.0, "order": 35.0, "action": 45.0, "cognition": 30.0, "expression": 30.0, "horizon": 20.0 } },
+      { "id": "specialist", "code": "03C", "name": "Specialist", "vector": { "identity": 15.0, "order": 25.0, "action": 40.0, "cognition": 15.0, "expression": 80.0, "horizon": 40.0 } },
+      { "id": "spokesperson", "code": "03D", "name": "Spokesperson", "vector": { "identity": 30.0, "order": 40.0, "action": 30.0, "cognition": 45.0, "expression": 10.0, "horizon": 30.0 } },
+      { "id": "avant-garde", "code": "03E", "name": "Avant-Garde", "vector": { "identity": 10.0, "order": 80.0, "action": 25.0, "cognition": 70.0, "expression": 20.0, "horizon": 10.0 } }
+    ]
+  },
+  {
+    "id": "walker",
+    "code": "04A",
+    "name": "Walker",
+    "quadrant": "Liberty",
+    "traits": ["Exploration", "Independence", "Autonomy"],
+    "vector": { "identity": 30.0, "order": 85.0, "action": 35.0, "cognition": 40.0, "expression": 60.0, "horizon": 30.0 },
+    "subArchetypes": [
+      { "id": "cosmopolitan", "code": "04B", "name": "Cosmopolitan", "vector": { "identity": 35.0, "order": 80.0, "action": 40.0, "cognition": 35.0, "expression": 35.0, "horizon": 20.0 } },
+      { "id": "challenger", "code": "04C", "name": "Challenger", "vector": { "identity": 20.0, "order": 75.0, "action": 10.0, "cognition": 30.0, "expression": 25.0, "horizon": 25.0 } },
+      { "id": "nomad", "code": "04D", "name": "Nomad", "vector": { "identity": 20.0, "order": 95.0, "action": 50.0, "cognition": 60.0, "expression": 75.0, "horizon": 35.0 } },
+      { "id": "traveler", "code": "04E", "name": "Traveler", "vector": { "identity": 35.0, "order": 85.0, "action": 45.0, "cognition": 55.0, "expression": 45.0, "horizon": 30.0 } }
+    ]
+  },
+  {
+    "id": "rebel",
+    "code": "05A",
+    "name": "Rebel",
+    "quadrant": "Liberty",
+    "traits": ["Audacity", "Nonconformity", "Subversion"],
+    "vector": { "identity": 20.0, "order": 95.0, "action": 10.0, "cognition": 35.0, "expression": 30.0, "horizon": 10.0 },
+    "subArchetypes": [
+      { "id": "anarchist", "code": "05B", "name": "Anarchist", "vector": { "identity": 15.0, "order": 100.0, "action": 15.0, "cognition": 30.0, "expression": 45.0, "horizon": 5.0 } },
+      { "id": "activist", "code": "05C", "name": "Activist", "vector": { "identity": 45.0, "order": 85.0, "action": 10.0, "cognition": 35.0, "expression": 20.0, "horizon": 15.0 } },
+      { "id": "iconoclast", "code": "05D", "name": "Iconoclast", "vector": { "identity": 15.0, "order": 90.0, "action": 15.0, "cognition": 20.0, "expression": 35.0, "horizon": 10.0 } },
+      { "id": "pirate", "code": "05E", "name": "Pirate", "vector": { "identity": 20.0, "order": 95.0, "action": 10.0, "cognition": 45.0, "expression": 25.0, "horizon": 40.0 } }
+    ]
+  },
+  {
+    "id": "comedian",
+    "code": "06A",
+    "name": "Comedian",
+    "quadrant": "Liberty",
+    "traits": ["Joy", "Fun", "Fantasy"],
+    "vector": { "identity": 50.0, "order": 85.0, "action": 65.0, "cognition": 70.0, "expression": 10.0, "horizon": 50.0 },
+    "subArchetypes": [
+      { "id": "child", "code": "06B", "name": "Child", "vector": { "identity": 45.0, "order": 85.0, "action": 75.0, "cognition": 75.0, "expression": 25.0, "horizon": 45.0 } },
+      { "id": "reveler", "code": "06C", "name": "Reveler", "vector": { "identity": 55.0, "order": 90.0, "action": 50.0, "cognition": 70.0, "expression": 10.0, "horizon": 50.0 } },
+      { "id": "multiform", "code": "06D", "name": "Multiform", "vector": { "identity": 40.0, "order": 90.0, "action": 55.0, "cognition": 60.0, "expression": 15.0, "horizon": 30.0 } },
+      { "id": "joker", "code": "06E", "name": "Joker", "vector": { "identity": 30.0, "order": 90.0, "action": 25.0, "cognition": 25.0, "expression": 10.0, "horizon": 30.0 } }
+    ]
+  },
+  {
+    "id": "enthusiast",
+    "code": "07A",
+    "name": "Enthusiast",
+    "quadrant": "Collectivity",
+    "traits": ["Dedication", "Enthusiasm", "Willingness"],
+    "vector": { "identity": 75.0, "order": 65.0, "action": 45.0, "cognition": 65.0, "expression": 15.0, "horizon": 60.0 },
+    "subArchetypes": [
+      { "id": "hedonist", "code": "07B", "name": "Hedonist", "vector": { "identity": 50.0, "order": 75.0, "action": 55.0, "cognition": 75.0, "expression": 15.0, "horizon": 50.0 } },
+      { "id": "naturist", "code": "07C", "name": "Naturist", "vector": { "identity": 65.0, "order": 70.0, "action": 70.0, "cognition": 80.0, "expression": 60.0, "horizon": 65.0 } },
+      { "id": "patriot", "code": "07D", "name": "Patriot", "vector": { "identity": 85.0, "order": 35.0, "action": 20.0, "cognition": 40.0, "expression": 25.0, "horizon": 90.0 } },
+      { "id": "sensualist", "code": "07E", "name": "Sensualist", "vector": { "identity": 60.0, "order": 65.0, "action": 55.0, "cognition": 80.0, "expression": 10.0, "horizon": 55.0 } }
+    ]
+  },
+  {
+    "id": "altruist",
+    "code": "08A",
+    "name": "Altruist",
+    "quadrant": "Collectivity",
+    "traits": ["Care", "Affection", "Giving"],
+    "vector": { "identity": 85.0, "order": 40.0, "action": 90.0, "cognition": 75.0, "expression": 75.0, "horizon": 55.0 },
+    "subArchetypes": [
+      { "id": "empath", "code": "08B", "name": "Empath", "vector": { "identity": 85.0, "order": 50.0, "action": 95.0, "cognition": 90.0, "expression": 80.0, "horizon": 50.0 } },
+      { "id": "interpreter", "code": "08C", "name": "Interpreter", "vector": { "identity": 75.0, "order": 35.0, "action": 65.0, "cognition": 35.0, "expression": 30.0, "horizon": 50.0 } },
+      { "id": "therapist", "code": "08D", "name": "Therapist", "vector": { "identity": 80.0, "order": 30.0, "action": 85.0, "cognition": 60.0, "expression": 75.0, "horizon": 60.0 } },
+      { "id": "vigilant", "code": "08E", "name": "Vigilant", "vector": { "identity": 70.0, "order": 25.0, "action": 30.0, "cognition": 30.0, "expression": 45.0, "horizon": 65.0 } }
+    ]
+  },
+  {
+    "id": "inhabitant",
+    "code": "09A",
+    "name": "Inhabitant",
+    "quadrant": "Collectivity",
+    "traits": ["Universality", "Mimicry", "Simplicity"],
+    "vector": { "identity": 90.0, "order": 30.0, "action": 70.0, "cognition": 25.0, "expression": 80.0, "horizon": 75.0 },
+    "subArchetypes": [
+      { "id": "democrat", "code": "09B", "name": "Democrat", "vector": { "identity": 90.0, "order": 50.0, "action": 45.0, "cognition": 35.0, "expression": 30.0, "horizon": 45.0 } },
+      { "id": "realist", "code": "09C", "name": "Realist", "vector": { "identity": 75.0, "order": 30.0, "action": 40.0, "cognition": 10.0, "expression": 75.0, "horizon": 65.0 } },
+      { "id": "servant", "code": "09D", "name": "Servant", "vector": { "identity": 95.0, "order": 25.0, "action": 85.0, "cognition": 45.0, "expression": 85.0, "horizon": 75.0 } },
+      { "id": "sociable", "code": "09E", "name": "Sociable", "vector": { "identity": 85.0, "order": 60.0, "action": 60.0, "cognition": 55.0, "expression": 25.0, "horizon": 55.0 } }
+    ]
+  },
+  {
+    "id": "idealist",
+    "code": "10A",
+    "name": "Idealist",
+    "quadrant": "Regularity",
+    "traits": ["Tranquility", "Trust", "Truth"],
+    "vector": { "identity": 40.0, "order": 25.0, "action": 60.0, "cognition": 70.0, "expression": 45.0, "horizon": 40.0 },
+    "subArchetypes": [
+      { "id": "believer", "code": "10B", "name": "Believer", "vector": { "identity": 70.0, "order": 20.0, "action": 70.0, "cognition": 85.0, "expression": 50.0, "horizon": 80.0 } },
+      { "id": "novice", "code": "10C", "name": "Novice", "vector": { "identity": 40.0, "order": 45.0, "action": 55.0, "cognition": 45.0, "expression": 40.0, "horizon": 30.0 } },
+      { "id": "optimist", "code": "10D", "name": "Optimist", "vector": { "identity": 50.0, "order": 35.0, "action": 60.0, "cognition": 75.0, "expression": 30.0, "horizon": 40.0 } },
+      { "id": "perfectionist", "code": "10E", "name": "Perfectionist", "vector": { "identity": 30.0, "order": 10.0, "action": 35.0, "cognition": 15.0, "expression": 65.0, "horizon": 55.0 } }
+    ]
+  },
+  {
+    "id": "ruler",
+    "code": "11A",
+    "name": "Ruler",
+    "quadrant": "Regularity",
+    "traits": ["Authority", "Order", "Stability"],
+    "vector": { "identity": 45.0, "order": 10.0, "action": 15.0, "cognition": 20.0, "expression": 20.0, "horizon": 70.0 },
+    "subArchetypes": [
+      { "id": "aristocrat", "code": "11B", "name": "Aristocrat", "vector": { "identity": 35.0, "order": 10.0, "action": 20.0, "cognition": 30.0, "expression": 20.0, "horizon": 95.0 } },
+      { "id": "diplomat", "code": "11C", "name": "Diplomat", "vector": { "identity": 60.0, "order": 15.0, "action": 65.0, "cognition": 25.0, "expression": 25.0, "horizon": 65.0 } },
+      { "id": "strategist", "code": "11D", "name": "Strategist", "vector": { "identity": 25.0, "order": 10.0, "action": 15.0, "cognition": 10.0, "expression": 70.0, "horizon": 50.0 } },
+      { "id": "leader", "code": "11E", "name": "Leader", "vector": { "identity": 45.0, "order": 15.0, "action": 10.0, "cognition": 35.0, "expression": 15.0, "horizon": 60.0 } }
+    ]
+  },
+  {
+    "id": "sage",
+    "code": "12A",
+    "name": "Sage",
+    "quadrant": "Regularity",
+    "traits": ["Knowledge", "Learning", "Transmission"],
+    "vector": { "identity": 30.0, "order": 35.0, "action": 60.0, "cognition": 15.0, "expression": 65.0, "horizon": 60.0 },
+    "subArchetypes": [
+      { "id": "detective", "code": "12B", "name": "Detective", "vector": { "identity": 25.0, "order": 25.0, "action": 35.0, "cognition": 10.0, "expression": 75.0, "horizon": 50.0 } },
+      { "id": "hermit", "code": "12C", "name": "Hermit", "vector": { "identity": 10.0, "order": 40.0, "action": 75.0, "cognition": 70.0, "expression": 95.0, "horizon": 70.0 } },
+      { "id": "guru", "code": "12D", "name": "Guru", "vector": { "identity": 40.0, "order": 30.0, "action": 65.0, "cognition": 80.0, "expression": 25.0, "horizon": 75.0 } },
+      { "id": "intellectual", "code": "12E", "name": "Intellectual", "vector": { "identity": 20.0, "order": 25.0, "action": 50.0, "cognition": 10.0, "expression": 70.0, "horizon": 55.0 } }
+    ]
+  }
+]
